@@ -9,7 +9,20 @@
     "geom:bbox":"124.72171,6.82626,124.72171,6.82626",
     "geom:latitude":6.82626,
     "geom:longitude":124.72171,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"MGS",
+    "gn:asciiname":"General Salipada K. Pendatun",
+    "gn:country_code":"PH",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060471,
+    "gn:latitude":6.82626,
+    "gn:longitude":124.72171,
+    "gn:modification_date":"2025-04-23",
+    "gn:name":"General Salipada K. Pendatun",
     "gn:population":31263,
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108697111 (Buluan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060471: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060471"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093079,
-    "wof:lastmodified":1795747321,
+    "wof:lastmodified":1795933043,
     "wof:name":"General Salipada K. Pendatun",
     "wof:parent_id":1108697111,
     "wof:placetype":"locality",

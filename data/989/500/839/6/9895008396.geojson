@@ -9,6 +9,18 @@
     "geom:bbox":"121.341225,10.40375,123.277946,12.122084",
     "geom:latitude":11.171658,
     "geom:longitude":122.440183,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Western Visayas",
+    "gn:country_code":"PH",
+    "gn:dem":62,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521304,
+    "gn:latitude":11.13,
+    "gn:longitude":122.53,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Western Visayas",
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Aklan (85675981), Antique (85675985), Capiz (85675989), Iloilo (85675993), Guimaras (85675999), Iloilo (85676299). A province or city record is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26, which covers 88 of the 103 records. The other 15 hold a wd:id that isn't the place's own item and are assigned to the region GeoNames files most of the populated places inside their boundary under. Bacolod follows Republic Act No. 12000 into the Negros Island Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521304: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521304"
         }
     ],
     "mz:hierarchy_label":1,
@@ -62,7 +79,7 @@
         }
     ],
     "wof:id":9895008396,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1795933043,
     "wof:name":"Western Visayas",
     "wof:parent_id":85632509,
     "wof:placetype":"macroregion",

@@ -9,6 +9,18 @@
     "geom:bbox":"125.072138,5.366194,126.604584,8.001232",
     "geom:latitude":7.18396,
     "geom:longitude":125.823191,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Davao",
+    "gn:country_code":"PH",
+    "gn:dem":78,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521309,
+    "gn:latitude":7.54734,
+    "gn:longitude":125.92499,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Davao",
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Davao del Norte (85676231), Compostela Valley (85676235), Davao del Sur (85676253), Davao Oriental (85676255), Davao (85676309), Davao Occidental (1108810255). A province or city record is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26, which covers 88 of the 103 records. The other 15 hold a wd:id that isn't the place's own item and are assigned to the region GeoNames files most of the populated places inside their boundary under. Bacolod follows Republic Act No. 12000 into the Negros Island Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521309: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521309"
         }
     ],
     "mz:hierarchy_label":1,
@@ -62,7 +79,7 @@
         }
     ],
     "wof:id":9895008401,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1795933043,
     "wof:name":"Davao Region",
     "wof:parent_id":85632509,
     "wof:placetype":"macroregion",

@@ -9,7 +9,20 @@
     "geom:bbox":"122.17552,6.48623,122.17552,6.48623",
     "geom:latitude":6.48623,
     "geom:longitude":122.17552,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"22",
+    "gn:asciiname":"Al-Barka",
+    "gn:country_code":"PH",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":13118057,
+    "gn:latitude":6.48623,
+    "gn:longitude":122.17552,
+    "gn:modification_date":"2024-10-20",
+    "gn:name":"Al-Barka",
     "gn:population":23736,
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108699737 (Tipo-tipo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13118057: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13118057"
         }
     ],
     "mz:is_current":1,
@@ -58,7 +76,7 @@
         }
     ],
     "wof:id":9895093080,
-    "wof:lastmodified":1795747321,
+    "wof:lastmodified":1795933043,
     "wof:name":"Al-Barka",
     "wof:parent_id":1108699737,
     "wof:placetype":"locality",
