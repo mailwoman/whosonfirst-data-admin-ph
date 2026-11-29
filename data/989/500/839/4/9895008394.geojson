@@ -9,6 +9,18 @@
     "geom:bbox":"116.927086,7.803833,122.697113,13.90125",
     "geom:latitude":11.365742,
     "geom:longitude":119.907046,
+    "gn:admin1_code":"41",
+    "gn:asciiname":"Mimaropa",
+    "gn:country_code":"PH",
+    "gn:dem":1506,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521296,
+    "gn:latitude":12.87014,
+    "gn:longitude":121.13403,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Mimaropa",
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Palawan (85676003), Romblon (85676007), Marinduque (85676149), Mindoro Occidental (85676153), Mindoro Oriental (85676159), Puerto Princesa (85676331). A province or city record is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26, which covers 88 of the 103 records. The other 15 hold a wd:id that isn't the place's own item and are assigned to the region GeoNames files most of the populated places inside their boundary under. Bacolod follows Republic Act No. 12000 into the Negros Island Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521296"
         }
     ],
     "mz:hierarchy_label":1,
@@ -62,7 +79,7 @@
         }
     ],
     "wof:id":9895008394,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1795933043,
     "wof:name":"Mimaropa",
     "wof:parent_id":85632509,
     "wof:placetype":"macroregion",

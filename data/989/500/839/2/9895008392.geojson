@@ -9,6 +9,18 @@
     "geom:bbox":"119.867058,14.408722,122.244252,16.521522",
     "geom:latitude":15.389318,
     "geom:longitude":120.815618,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Central Luzon",
+    "gn:country_code":"PH",
+    "gn:dem":12,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521305,
+    "gn:latitude":15.30714,
+    "gn:longitude":120.79762,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Central Luzon",
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Aurora (85676065), Bataan (85676093), Tarlac (85676097), Nueva Ecija (85676101), Pampanga (85676107), Zambales (85676113), Bulacan (85676135), Angeles (85676351), Olongapo (85676361). A province or city record is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26, which covers 88 of the 103 records. The other 15 hold a wd:id that isn't the place's own item and are assigned to the region GeoNames files most of the populated places inside their boundary under. Bacolod follows Republic Act No. 12000 into the Negros Island Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521305"
         }
     ],
     "mz:hierarchy_label":1,
@@ -62,7 +79,7 @@
         }
     ],
     "wof:id":9895008392,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1795933043,
     "wof:name":"Central Luzon",
     "wof:parent_id":85632509,
     "wof:placetype":"macroregion",

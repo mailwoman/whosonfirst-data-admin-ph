@@ -9,6 +9,18 @@
     "geom:bbox":"120.567055,13.164556,122.791186,15.212111",
     "geom:latitude":14.180613,
     "geom:longitude":121.55153,
+    "gn:admin1_code":"40",
+    "gn:asciiname":"Calabarzon",
+    "gn:country_code":"PH",
+    "gn:dem":16,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":7521303,
+    "gn:latitude":14.31,
+    "gn:longitude":121.09,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Calabarzon",
+    "gn:timezone":"Asia/Manila",
     "iso:country":"PH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First region records Cavite (85676127), Batangas (85676131), Laguna (85676141), Rizal (85676145), Quezon (85676161), Lucena (85676441). A province or city record is assigned to the region its Wikidata item is located in (P131), read on 2026-11-26, which covers 88 of the 103 records. The other 15 hold a wd:id that isn't the place's own item and are assigned to the region GeoNames files most of the populated places inside their boundary under. Bacolod follows Republic Act No. 12000 into the Negros Island Region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 7521303: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7521303"
         }
     ],
     "mz:hierarchy_label":1,
@@ -62,7 +79,7 @@
         }
     ],
     "wof:id":9895008393,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1795933043,
     "wof:name":"Calabarzon",
     "wof:parent_id":85632509,
     "wof:placetype":"macroregion",
