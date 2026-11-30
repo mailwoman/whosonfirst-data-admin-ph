@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0021,14.0076,123.0421,14.0476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375729566947: \"54be2315-557b-40b3-b5c0-7c8cffe5676b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702012
+        "gn:id":1702012,
+        "ovtr:id":"54be2315-557b-40b3-b5c0-7c8cffe5676b"
     },
     "wof:country":"PH",
     "wof:geomhash":"946a91c8ee80216569e415d769764aa9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326534365,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mancamagong",
     "wof:parent_id":1108696931,
     "wof:placetype":"locality",

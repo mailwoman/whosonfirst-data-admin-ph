@@ -28,6 +28,12 @@
     "lbl:bbox":"124.29528,6.11056,124.33528,6.15056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483395019667: \"08b16abf-99d3-47dd-834c-9e964dd4f901\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1717127
+        "gn:id":1717127,
+        "ovtr:id":"08b16abf-99d3-47dd-834c-9e964dd4f901"
     },
     "wof:country":"PH",
     "wof:geomhash":"b590d003217cea71a0dddf744bc20e46",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1210003645,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Colong-Colong",
     "wof:parent_id":1108698747,
     "wof:placetype":"locality",

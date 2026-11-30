@@ -28,6 +28,12 @@
     "lbl:bbox":"123.36688,13.16323,123.40688,13.20323",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660536924110: \"d7c1c792-40cd-4cea-8ec1-35c3794a04b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639574
+        "gn:id":7639574,
+        "ovtr:id":"d7c1c792-40cd-4cea-8ec1-35c3794a04b4"
     },
     "wof:country":"PH",
     "wof:geomhash":"76aa4c70a133a2f61340f4d8e61d4d2f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310410405,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangyawon",
     "wof:parent_id":1108698685,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"122.5153,9.4978,122.5553,9.5378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8383414485362: \"be6c5f4a-afd9-44b4-8e0e-19bf2038197e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1722800
+        "gn:id":1722800,
+        "ovtr:id":"be6c5f4a-afd9-44b4-8e0e-19bf2038197e"
     },
     "wof:country":"PH",
     "wof:geomhash":"970c044591dbc1286c8c012fccfc7b15",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1277102887,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buluangan",
     "wof:parent_id":1108697727,
     "wof:placetype":"locality",

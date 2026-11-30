@@ -28,6 +28,12 @@
     "lbl:bbox":"122.37381,11.01503,122.41381,11.05503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619127897815: \"34c7b638-4d92-49a4-a2d9-934a11021c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732034
+        "gn:id":1732034,
+        "ovtr:id":"34c7b638-4d92-49a4-a2d9-934a11021c33"
     },
     "wof:country":"PH",
     "wof:geomhash":"acc7717733717240049989c930ef0191",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327425891,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aglubong",
     "wof:parent_id":1108697811,
     "wof:placetype":"locality",

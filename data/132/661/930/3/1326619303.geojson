@@ -28,6 +28,12 @@
     "lbl:bbox":"123.3483,7.4161,123.3883,7.4561",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373753035314: \"d34a3a96-5b6e-4cd5-b7b1-980b39890d26\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1958646
+        "gn:id":1958646,
+        "ovtr:id":"d34a3a96-5b6e-4cd5-b7b1-980b39890d26"
     },
     "wof:country":"PH",
     "wof:geomhash":"8a3ebee7e3eb16feeb07fb3bfe0895c2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326619303,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper Panikian",
     "wof:parent_id":1108698913,
     "wof:placetype":"locality",

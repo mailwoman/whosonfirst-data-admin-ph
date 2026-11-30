@@ -28,6 +28,12 @@
     "lbl:bbox":"120.8666,17.01048,120.9066,17.05048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358983061498: \"a62f1bc6-8d35-4c99-a918-821ab6e16aee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9607692
+        "gn:id":9607692,
+        "ovtr:id":"a62f1bc6-8d35-4c99-a918-821ab6e16aee"
     },
     "wof:country":"PH",
     "wof:geomhash":"ad3107ba8b95ec1e37b9e5fcc27f61ca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226628977,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banguen Oriente",
     "wof:parent_id":1108696961,
     "wof:placetype":"locality",

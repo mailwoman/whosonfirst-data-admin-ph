@@ -16,6 +16,12 @@
     "lbl:bbox":"121.30753,13.81023,121.34753,13.85023",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975519228953: \"00c4260d-38ec-4fe1-9c88-e448d61301b7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,6 +44,7 @@
     "wof:concordances":{
         "gn:id":1692302,
         "gp:id":91424670,
+        "ovtr:id":"00c4260d-38ec-4fe1-9c88-e448d61301b7",
         "qs_pg:id":134484
     },
     "wof:country":"PH",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890421935,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Putingkahoy",
     "wof:parent_id":1108699223,
     "wof:placetype":"locality",

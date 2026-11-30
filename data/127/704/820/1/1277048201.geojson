@@ -28,6 +28,12 @@
     "lbl:bbox":"120.8222,16.897,120.8622,16.937",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8493229434951: \"c9698b24-43be-4918-92e3-1a0f7283399e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1721221
+        "gn:id":1721221,
+        "ovtr:id":"c9698b24-43be-4918-92e3-1a0f7283399e"
     },
     "wof:country":"PH",
     "wof:geomhash":"5f1be48c668226173622fd907453ed5d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277048201,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cadadanan",
     "wof:parent_id":1108699599,
     "wof:placetype":"locality",

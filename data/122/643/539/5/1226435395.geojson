@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0087,13.6241,123.0487,13.6641",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8086052943419: \"a95abce7-8c6d-41ce-8b43-1d9eaf1239f8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1714333
+        "gn:id":1714333,
+        "ovtr:id":"a95abce7-8c6d-41ce-8b43-1d9eaf1239f8"
     },
     "wof:country":"PH",
     "wof:geomhash":"54dd2fcbfeb6ac77ab62b45980416d77",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226435395,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Duangniog",
     "wof:parent_id":1108698069,
     "wof:placetype":"locality",

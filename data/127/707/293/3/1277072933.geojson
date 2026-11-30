@@ -28,6 +28,12 @@
     "lbl:bbox":"123.9961,12.6748,124.0361,12.7148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8593746537868: \"36111a73-d142-4a93-9eb1-f74d19e1b937\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -101,7 +107,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1723419
+        "gn:id":1723419,
+        "ovtr:id":"36111a73-d142-4a93-9eb1-f74d19e1b937"
     },
     "wof:country":"PH",
     "wof:geomhash":"088a7a02a1fea33977fb02dee2057e28",
@@ -116,7 +123,7 @@
         }
     ],
     "wof:id":1277072933,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buena Vista",
     "wof:parent_id":1108697779,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.75889,8.03972,124.79889,8.07972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8816053757087: \"64412fb2-54e8-4ef8-87f6-54a2043caf95\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1689908
+        "gn:id":1689908,
+        "ovtr:id":"64412fb2-54e8-4ef8-87f6-54a2043caf95"
     },
     "wof:country":"PH",
     "wof:geomhash":"e9e9461ec19385c95b0e6c07007d796d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327422293,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sangaya",
     "wof:parent_id":1108699627,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"125.48889,7.11167,125.52889,7.15167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8877040716011: \"1bb7b2db-c734-4891-b818-3ae2efde3a97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1725478
+        "gn:id":1725478,
+        "ovtr:id":"1bb7b2db-c734-4891-b818-3ae2efde3a97"
     },
     "wof:country":"PH",
     "wof:geomhash":"ca9bc919f00a8645df87dcca595b3453",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310085935,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Biao Tenda",
     "wof:parent_id":1108698611,
     "wof:placetype":"locality",

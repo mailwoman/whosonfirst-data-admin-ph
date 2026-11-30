@@ -28,6 +28,12 @@
     "lbl:bbox":"122.0468,13.8089,122.0868,13.8489",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227578447711: \"f55eeab0-e6fa-4f27-80dc-6934305af03c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711422
+        "gn:id":1711422,
+        "ovtr:id":"f55eeab0-e6fa-4f27-80dc-6934305af03c"
     },
     "wof:country":"PH",
     "wof:geomhash":"75798cfd098ef310f41158de88375ac7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259534767,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibabang Casasahan",
     "wof:parent_id":1108697695,
     "wof:placetype":"locality",

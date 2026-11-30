@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0654,10.735,123.1054,10.775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770599691771: \"15aaed41-e891-4555-9838-7c8569dace23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712482
+        "gn:id":1712482,
+        "ovtr:id":"15aaed41-e891-4555-9838-7c8569dace23"
     },
     "wof:country":"PH",
     "wof:geomhash":"53384ec296bfaa13e053639767c7bb9f",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1259409101,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guimbalaon",
     "wof:parent_id":1108699495,
     "wof:placetype":"locality",

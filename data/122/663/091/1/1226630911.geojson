@@ -28,6 +28,12 @@
     "lbl:bbox":"124.291,11.885,124.331,11.925",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256256011888: \"c500c459-4fb6-49a9-a7d3-3e1bcdb6e80c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1681495
+        "gn:id":1681495,
+        "ovtr:id":"c500c459-4fb6-49a9-a7d3-3e1bcdb6e80c"
     },
     "wof:country":"PH",
     "wof:geomhash":"e3e054187e67e634aa8e97456c9f3c40",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226630911,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tunga-Tunga",
     "wof:parent_id":1108696645,
     "wof:placetype":"locality",

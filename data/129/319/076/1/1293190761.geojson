@@ -28,6 +28,12 @@
     "lbl:bbox":"124.8357,10.6188,124.8757,10.6588",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872841353219: \"5293b991-89f0-47ce-811b-d633837b49d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7537009
+        "gn:id":7537009,
+        "ovtr:id":"5293b991-89f0-47ce-811b-d633837b49d6"
     },
     "wof:country":"PH",
     "wof:geomhash":"e373919d6e2dc18f4bf1b7e50fb103b5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293190761,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makinsas",
     "wof:parent_id":1108696975,
     "wof:placetype":"locality",

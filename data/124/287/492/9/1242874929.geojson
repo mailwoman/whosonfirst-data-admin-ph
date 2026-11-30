@@ -28,6 +28,12 @@
     "lbl:bbox":"120.8708,15.7458,120.9108,15.7858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8291108460273: \"bb39e45d-3d6e-4c86-a657-d1f87dd7beea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1706171
+        "gn:id":1706171,
+        "ovtr:id":"bb39e45d-3d6e-4c86-a657-d1f87dd7beea"
     },
     "wof:country":"PH",
     "wof:geomhash":"c5c4a9e2a8ac02c31d0c97cc7dceb762",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1242874929,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ling-Lingay",
     "wof:parent_id":1108698521,
     "wof:placetype":"locality",

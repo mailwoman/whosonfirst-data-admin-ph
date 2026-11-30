@@ -28,6 +28,12 @@
     "lbl:bbox":"122.1902,10.66246,122.2302,10.70246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8116054691247: \"05c3b3b6-ef88-4539-af99-0efbb01cf763\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1683369
+        "gn:id":1683369,
+        "ovtr:id":"05c3b3b6-ef88-4539-af99-0efbb01cf763"
     },
     "wof:country":"PH",
     "wof:geomhash":"9241aa5bd28e27539c6681d475f2c0d9",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344178679,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tan-agan",
     "wof:parent_id":1108698469,
     "wof:placetype":"locality",

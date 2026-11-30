@@ -28,6 +28,12 @@
     "lbl:bbox":"124.29,9.82,124.33,9.86",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843871380972: \"2348053d-6ebf-451b-ba73-4cd1e6d84094\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7461291
+        "gn:id":7461291,
+        "ovtr:id":"2348053d-6ebf-451b-ba73-4cd1e6d84094"
     },
     "wof:country":"PH",
     "wof:geomhash":"86e2365471fcb3ae5afad1098b2ccc29",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243574353,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dal Pilar",
     "wof:parent_id":1108698879,
     "wof:placetype":"locality",

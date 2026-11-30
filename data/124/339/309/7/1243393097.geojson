@@ -28,6 +28,12 @@
     "lbl:bbox":"121.25492,13.17549,121.29492,13.21549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092422149467: \"fa5e56b1-0db9-4416-94c5-8ac87fd177da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728484
+        "gn:id":1728484,
+        "ovtr:id":"fa5e56b1-0db9-4416-94c5-8ac87fd177da"
     },
     "wof:country":"PH",
     "wof:geomhash":"79c3be50d98906d9ea0c49ce4f336301",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243393097,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bangonan",
     "wof:parent_id":1108699851,
     "wof:placetype":"locality",

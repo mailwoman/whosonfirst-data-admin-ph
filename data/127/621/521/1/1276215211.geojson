@@ -28,6 +28,12 @@
     "lbl:bbox":"123.86333,7.86333,123.90333,7.90333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577662445357: \"9e82f6b9-e932-4382-97de-af584c2ef274\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1715660
+        "gn:id":1715660,
+        "ovtr:id":"9e82f6b9-e932-4382-97de-af584c2ef274"
     },
     "wof:country":"PH",
     "wof:geomhash":"67e5e649eba172f5380c108adc10da21",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276215211,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dansalon",
     "wof:parent_id":1108698683,
     "wof:placetype":"locality",

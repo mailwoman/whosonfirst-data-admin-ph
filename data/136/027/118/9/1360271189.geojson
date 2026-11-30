@@ -28,6 +28,12 @@
     "lbl:bbox":"123.3114,9.5794,123.3514,9.6194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8120686881641: \"4bea0deb-7b75-4fd6-aa1f-6a86d6532a40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709479
+        "gn:id":1709479,
+        "ovtr:id":"4bea0deb-7b75-4fd6-aa1f-6a86d6532a40"
     },
     "wof:country":"PH",
     "wof:geomhash":"142e2f2cc02b5c04795ce47c954f3bae",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360271189,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kampisong",
     "wof:parent_id":1108697647,
     "wof:placetype":"locality",

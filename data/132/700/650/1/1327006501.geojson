@@ -28,6 +28,12 @@
     "lbl:bbox":"124.9275,6.91861,124.9675,6.95861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952551760287: \"499e6ed4-50c2-4cba-97ee-773d45f4cc30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1692593
+        "gn:id":1692593,
+        "ovtr:id":"499e6ed4-50c2-4cba-97ee-773d45f4cc30"
     },
     "wof:country":"PH",
     "wof:geomhash":"239ab492432daec7294462a42a655574",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327006501,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulang Lupa",
     "wof:parent_id":1108698175,
     "wof:placetype":"locality",

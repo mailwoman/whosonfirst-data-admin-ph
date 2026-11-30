@@ -28,6 +28,12 @@
     "lbl:bbox":"124.86333,10.89667,124.90333,10.93667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665483934059: \"387e177b-e10e-457f-af5a-b0f0a56ba80f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1720726
+        "gn:id":1720726,
+        "ovtr:id":"387e177b-e10e-457f-af5a-b0f0a56ba80f"
     },
     "wof:country":"PH",
     "wof:geomhash":"89eb6d6932e6a1e3153dfaebb65a1383",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209805449,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calaghosan",
     "wof:parent_id":1108698007,
     "wof:placetype":"locality",

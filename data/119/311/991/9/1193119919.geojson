@@ -28,6 +28,12 @@
     "lbl:bbox":"121.1415,17.3772,121.1815,17.4172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253168861815: \"cf502ea0-629a-4298-9bea-2ba5cdb7f033\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702462
+        "gn:id":1702462,
+        "ovtr:id":"cf502ea0-629a-4298-9bea-2ba5cdb7f033"
     },
     "wof:country":"PH",
     "wof:geomhash":"78b1f670dfae47952b3d8d36deccfd72",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1193119919,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malucusod",
     "wof:parent_id":1108698825,
     "wof:placetype":"locality",

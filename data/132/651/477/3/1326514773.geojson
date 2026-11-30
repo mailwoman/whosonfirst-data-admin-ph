@@ -28,6 +28,12 @@
     "lbl:bbox":"124.5675,12.223,124.6075,12.263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286705739418: \"141cc516-fb73-46cb-b890-75ba36150987\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8304909
+        "gn:id":8304909,
+        "ovtr:id":"141cc516-fb73-46cb-b890-75ba36150987"
     },
     "wof:country":"PH",
     "wof:geomhash":"b47fd273a90ebc0c8f0f7ac5291e5d82",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326514773,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Capacuan",
     "wof:parent_id":1108697221,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"123.6894,13.3037,123.7294,13.3437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824894945215: \"44566879-45b8-4e8b-b8be-0bbb9ddd8a04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7455052
+        "gn:id":7455052,
+        "ovtr:id":"44566879-45b8-4e8b-b8be-0bbb9ddd8a04"
     },
     "wof:country":"PH",
     "wof:geomhash":"6b7e013c6824e5d4e975fb142029bb7d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326528547,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagnabong",
     "wof:parent_id":1108698305,
     "wof:placetype":"locality",

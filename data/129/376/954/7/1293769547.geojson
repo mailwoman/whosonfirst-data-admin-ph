@@ -28,6 +28,12 @@
     "lbl:bbox":"123.6249,11.0523,123.6649,11.0923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102973131498: \"2feda257-f005-44f6-92cb-251e963d6a33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7440955
+        "gn:id":7440955,
+        "ovtr:id":"2feda257-f005-44f6-92cb-251e963d6a33"
     },
     "wof:country":"PH",
     "wof:geomhash":"fe9848e70e27c7edabb369f8e113620f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293769547,
-    "wof:lastmodified":1566679840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luyong Baybay",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

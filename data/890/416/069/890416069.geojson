@@ -30,6 +30,13 @@
     "lbl:bbox":"121.40333,13.91111,121.44333,13.95111",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1719274: \"Candelaria\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1719274"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":8.0,
@@ -258,7 +265,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1719276,
+        "gn:id":1719274,
         "gp:id":91798146,
         "qs_pg:id":88058,
         "wd:id":"Q103841",
@@ -292,7 +299,7 @@
         }
     ],
     "wof:id":890416069,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Candelaria",
     "wof:parent_id":1108697245,
     "wof:placetype":"locality",

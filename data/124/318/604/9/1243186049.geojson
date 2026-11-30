@@ -28,6 +28,12 @@
     "lbl:bbox":"120.3973,17.4758,120.4373,17.5158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729405333845: \"993354b5-e756-44cc-b487-fade59ae11e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1720015
+        "gn:id":1720015,
+        "ovtr:id":"993354b5-e756-44cc-b487-fade59ae11e3"
     },
     "wof:country":"PH",
     "wof:geomhash":"dac7d2382f2a364fd5b54611c88f5687",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243186049,
-    "wof:lastmodified":1566682646,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calunboyan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

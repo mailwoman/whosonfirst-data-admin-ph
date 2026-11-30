@@ -29,6 +29,12 @@
     "lbl:bbox":"122.58,10.84667,122.62,10.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8338610808034: \"940e86bf-16d7-4698-b668-0aaf8bb76991\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1715362
+        "gn:id":1715362,
+        "ovtr:id":"940e86bf-16d7-4698-b668-0aaf8bb76991"
     },
     "wof:country":"PH",
     "wof:geomhash":"aa03908ea3228dbf03598f4f5164b733",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226140163,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dauis Norte",
     "wof:parent_id":1108698575,
     "wof:placetype":"locality",

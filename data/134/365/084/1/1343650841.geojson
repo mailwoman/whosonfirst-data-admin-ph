@@ -28,6 +28,12 @@
     "lbl:bbox":"123.3801,7.3644,123.4201,7.4044",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393427190356: \"6fd19801-6c32-408f-9379-12a07afd433e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1958651
+        "gn:id":1958651,
+        "ovtr:id":"6fd19801-6c32-408f-9379-12a07afd433e"
     },
     "wof:country":"PH",
     "wof:geomhash":"ce6441e62997052c50d0fd2a55807465",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343650841,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayabaya",
     "wof:parent_id":1108699585,
     "wof:placetype":"locality",

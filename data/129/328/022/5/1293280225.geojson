@@ -28,6 +28,12 @@
     "lbl:bbox":"125.635,7.52333,125.675,7.56333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460115911908: \"e61d714a-d996-4374-a21b-bb39cbb5e4df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1697767
+        "gn:id":1697767,
+        "ovtr:id":"e61d714a-d996-4374-a21b-bb39cbb5e4df"
     },
     "wof:country":"PH",
     "wof:geomhash":"96b04067842e2a9f17050afd02d7a9b7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293280225,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"New Kalipunan",
     "wof:parent_id":1108699431,
     "wof:placetype":"locality",

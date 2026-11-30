@@ -28,6 +28,12 @@
     "lbl:bbox":"120.77849,18.0878,120.81849,18.1278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102552158375: \"608369bb-cce1-4ce4-bffa-fe6ae386f417\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8347161
+        "gn:id":8347161,
+        "ovtr:id":"608369bb-cce1-4ce4-bffa-fe6ae386f417"
     },
     "wof:country":"PH",
     "wof:geomhash":"589f0d4b2b6ab7ac49c58cc2e1168568",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277088063,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talogtog",
     "wof:parent_id":1108698621,
     "wof:placetype":"locality",

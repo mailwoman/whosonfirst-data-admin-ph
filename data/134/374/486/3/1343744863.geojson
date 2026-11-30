@@ -28,6 +28,12 @@
     "lbl:bbox":"120.713,17.324,120.753,17.364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010735009511: \"16fbe837-d642-4cf2-9390-bf941bd3d647\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1730993
+        "gn:id":1730993,
+        "ovtr:id":"16fbe837-d642-4cf2-9390-bf941bd3d647"
     },
     "wof:country":"PH",
     "wof:geomhash":"d18559dc4d6485c1d2dd3a8a6c0417da",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343744863,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampayoc",
     "wof:parent_id":1108698131,
     "wof:placetype":"locality",

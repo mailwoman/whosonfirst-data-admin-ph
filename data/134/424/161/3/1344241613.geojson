@@ -28,6 +28,12 @@
     "lbl:bbox":"124.84667,12.44667,124.88667,12.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410361954772: \"f7a59c95-35ee-4391-b16d-80b5e8e0115c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1713061
+        "gn:id":1713061,
+        "ovtr:id":"f7a59c95-35ee-4391-b16d-80b5e8e0115c"
     },
     "wof:country":"PH",
     "wof:geomhash":"982dad63a9c73156b49a99460965bea6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344241613,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Genagdanan",
     "wof:parent_id":1108698641,
     "wof:placetype":"locality",

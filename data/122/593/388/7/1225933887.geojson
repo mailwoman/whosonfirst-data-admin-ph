@@ -29,6 +29,12 @@
     "lbl:bbox":"125.06333,10.21333,125.10333,10.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8934162428669: \"03e17f00-0f50-4b66-939e-c356bd5dfeec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1703806
+        "gn:id":1703806,
+        "ovtr:id":"03e17f00-0f50-4b66-939e-c356bd5dfeec"
     },
     "wof:country":"PH",
     "wof:geomhash":"7d301a3a2677495bba9f00480b7a41fd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225933887,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magopas",
     "wof:parent_id":1108698089,
     "wof:placetype":"locality",

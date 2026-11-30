@@ -29,6 +29,12 @@
     "lbl:bbox":"123.81194,9.83278,123.85194,9.87278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8103988502116: \"6ae0404b-8f93-4829-8fa6-1f11d5045364\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718852
+        "gn:id":1718852,
+        "ovtr:id":"6ae0404b-8f93-4829-8fa6-1f11d5045364"
     },
     "wof:country":"PH",
     "wof:geomhash":"74e36215b250bedd789f693afcab48cd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1292986687,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canto-mucad",
     "wof:parent_id":1108698117,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"123.4522,7.6632,123.4922,7.7032",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592501376688: \"958413ed-01b8-48d1-83db-1929b5a86fbb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1714761
+        "gn:id":1714761,
+        "ovtr:id":"958413ed-01b8-48d1-83db-1929b5a86fbb"
     },
     "wof:country":"PH",
     "wof:geomhash":"2dbd2d39635ec070cecdfadc469d9b76",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1276436423,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diniapan",
     "wof:parent_id":1108699291,
     "wof:placetype":"locality",

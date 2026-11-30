@@ -28,6 +28,12 @@
     "lbl:bbox":"120.45732,17.68417,120.49732,17.72417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8366164116211: \"f8a2e1a2-1b11-4a79-8e42-a35694f38147\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8375010
+        "gn:id":8375010,
+        "ovtr:id":"f8a2e1a2-1b11-4a79-8e42-a35694f38147"
     },
     "wof:country":"PH",
     "wof:geomhash":"e3ecff7c47eff774c21b1895e7ba2a17",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243568091,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Macatcatad",
     "wof:parent_id":1108698257,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":122.4932,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8274296735009: \"c023f6ca-b054-48d0-8796-6ea2d532699a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1712883,
+        "ovtr:id":"c023f6ca-b054-48d0-8796-6ea2d532699a",
         "qs_pg:id":87793
     },
     "wof:country":"PH",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1125847825,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gines-Patay",
     "wof:parent_id":1108697811,
     "wof:placetype":"locality",

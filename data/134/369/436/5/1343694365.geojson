@@ -28,6 +28,12 @@
     "lbl:bbox":"122.1041,12.5105,122.1441,12.5505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882240592708: \"89fc4b5d-6cc3-4329-ada6-ac5bf1ddd63d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1724932
+        "gn:id":1724932,
+        "ovtr:id":"89fc4b5d-6cc3-4329-ada6-ac5bf1ddd63d"
     },
     "wof:country":"PH",
     "wof:geomhash":"cd866d715eb69c33fbc3b85f57277ab5",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343694365,
-    "wof:lastmodified":1566679551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binongaan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

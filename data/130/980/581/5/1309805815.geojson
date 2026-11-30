@@ -29,6 +29,12 @@
     "lbl:bbox":"121.55494,16.82066,121.59494,16.86066",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741682675075: \"4ec59a33-7cf9-4f3a-9620-e8cdd9526054\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1679922
+        "gn:id":1679922,
+        "ovtr:id":"4ec59a33-7cf9-4f3a-9620-e8cdd9526054"
     },
     "wof:country":"PH",
     "wof:geomhash":"7ab194d0d1654a7ce35ba4bf1d31b68d",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1309805815,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villafuerte",
     "wof:parent_id":1108699257,
     "wof:placetype":"locality",

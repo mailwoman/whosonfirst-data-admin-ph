@@ -28,6 +28,12 @@
     "lbl:bbox":"120.447,13.3871,120.487,13.4271",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8795242428538: \"4a4e44d8-7d00-4776-918c-0e69e65e37f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1705241
+        "gn:id":1705241,
+        "ovtr:id":"4a4e44d8-7d00-4776-918c-0e69e65e37f2"
     },
     "wof:country":"PH",
     "wof:geomhash":"aa21ce65eb757aeac9e8cdbf05b344cc",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260211745,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumang Bayan",
     "wof:parent_id":1108698753,
     "wof:placetype":"locality",

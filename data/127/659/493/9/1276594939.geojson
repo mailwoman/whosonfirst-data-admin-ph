@@ -29,6 +29,12 @@
     "lbl:bbox":"120.81861,14.14694,120.85861,14.18694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8466349817955: \"efb075ea-c922-454c-9b52-8e0272c491bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1682563
+        "gn:id":1682563,
+        "ovtr:id":"efb075ea-c922-454c-9b52-8e0272c491bc"
     },
     "wof:country":"PH",
     "wof:geomhash":"5217022a76053c8eed76297f968afc8d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276594939,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawanak Ibaba",
     "wof:parent_id":1108696623,
     "wof:placetype":"locality",

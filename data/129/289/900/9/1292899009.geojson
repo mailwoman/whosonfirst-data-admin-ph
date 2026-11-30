@@ -28,6 +28,12 @@
     "lbl:bbox":"123.6586,13.4276,123.6986,13.4676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8944032941134: \"c8cbcda7-e3cb-462e-8a5d-0a63dde36b11\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1716838
+        "gn:id":1716838,
+        "ovtr:id":"c8cbcda7-e3cb-462e-8a5d-0a63dde36b11"
     },
     "wof:country":"PH",
     "wof:geomhash":"4fe1c22e09b65c6665cf866fd25db073",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292899009,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Corocoro",
     "wof:parent_id":1108699741,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"125.8509,7.2942,125.8909,7.3342",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204827417294: \"e2f28932-2b64-4eea-a0c5-c03c51feb0b9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1721287
+        "gn:id":1721287,
+        "ovtr:id":"e2f28932-2b64-4eea-a0c5-c03c51feb0b9"
     },
     "wof:country":"PH",
     "wof:geomhash":"debae8a1cc65a1e5dcf022b9e85fd8d4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226230167,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cabuyan",
     "wof:parent_id":1108698193,
     "wof:placetype":"locality",

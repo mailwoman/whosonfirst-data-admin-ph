@@ -28,6 +28,12 @@
     "lbl:bbox":"121.07154,16.75067,121.11154,16.79067",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657318135919: \"8b07b950-b45a-42e1-b53d-d352199e1038\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711482
+        "gn:id":1711482,
+        "ovtr:id":"8b07b950-b45a-42e1-b53d-d352199e1038"
     },
     "wof:country":"PH",
     "wof:geomhash":"55720a76a228700e6687a494cb7b6579",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309875505,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hulyaban",
     "wof:parent_id":1108697917,
     "wof:placetype":"locality",

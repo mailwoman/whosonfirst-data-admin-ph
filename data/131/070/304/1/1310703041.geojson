@@ -27,6 +27,12 @@
     "lbl:bbox":"121.1809,13.4106,121.2209,13.4506",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203342391298: \"798ca0e5-eb04-4f08-aa25-e177315589fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1706927
+        "gn:id":1706927,
+        "ovtr:id":"798ca0e5-eb04-4f08-aa25-e177315589fd"
     },
     "wof:country":"PH",
     "wof:geomhash":"be2dafc6e238c29f0d9a6a120c277a31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310703041,
-    "wof:lastmodified":1566681300,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lazareto",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

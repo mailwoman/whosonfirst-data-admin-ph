@@ -28,6 +28,12 @@
     "lbl:bbox":"124.0848,9.8555,124.1248,9.8955",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772584731098: \"23d5762b-4c1d-44cb-8581-9e9a0b0da1c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7443313
+        "gn:id":7443313,
+        "ovtr:id":"23d5762b-4c1d-44cb-8581-9e9a0b0da1c3"
     },
     "wof:country":"PH",
     "wof:geomhash":"b9b0937224b2c4b6bb234e9a50cde1de",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343355853,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kebasacan",
     "wof:parent_id":1108699075,
     "wof:placetype":"locality",

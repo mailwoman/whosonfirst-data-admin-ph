@@ -29,6 +29,12 @@
     "lbl:bbox":"119.97417,4.95222,120.01417,4.99222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8486215229384: \"67ceb08f-d111-4915-83f0-4bfa1a002d4a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1705596
+        "gn:id":1705596,
+        "ovtr:id":"67ceb08f-d111-4915-83f0-4bfa1a002d4a"
     },
     "wof:country":"PH",
     "wof:geomhash":"31323147ca7605dedfe83db8af5a254f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259456327,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Luuk Bunta",
     "wof:parent_id":1108698667,
     "wof:placetype":"locality",

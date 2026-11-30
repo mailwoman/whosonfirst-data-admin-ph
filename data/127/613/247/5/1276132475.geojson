@@ -28,6 +28,12 @@
     "lbl:bbox":"120.4992,17.273,120.5392,17.313",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8494674795184: \"c3f314be-aa58-4821-9246-f042bddb63cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1691323
+        "gn:id":1691323,
+        "ovtr:id":"c3f314be-aa58-4821-9246-f042bddb63cd"
     },
     "wof:country":"PH",
     "wof:geomhash":"5be39abe579beb25490f01ab057cc30b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276132475,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sabangan Pingan",
     "wof:parent_id":1108697127,
     "wof:placetype":"locality",

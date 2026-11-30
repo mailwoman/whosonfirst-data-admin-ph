@@ -28,6 +28,12 @@
     "lbl:bbox":"122.1004,11.0045,122.1404,11.0445",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394147574318: \"c273045b-93ab-47e3-b271-e252c2736c17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1722793
+        "gn:id":1722793,
+        "ovtr:id":"c273045b-93ab-47e3-b271-e252c2736c17"
     },
     "wof:country":"PH",
     "wof:geomhash":"747c740f80a62a7bd28c5dae18bd5710",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326727713,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buluangan Second",
     "wof:parent_id":1108699833,
     "wof:placetype":"locality",

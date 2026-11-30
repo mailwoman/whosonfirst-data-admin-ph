@@ -28,6 +28,12 @@
     "lbl:bbox":"122.04121,11.36401,122.08121,11.40401",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602091267221: \"54a04608-edff-4a42-ae7a-9b939693ec25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728630
+        "gn:id":1728630,
+        "ovtr:id":"54a04608-edff-4a42-ae7a-9b939693ec25"
     },
     "wof:country":"PH",
     "wof:geomhash":"e38cb3612b2f680ea4b74703de7614af",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1343582813,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balacbalac",
     "wof:parent_id":1108697405,
     "wof:placetype":"locality",

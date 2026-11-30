@@ -28,6 +28,12 @@
     "lbl:bbox":"120.95891,12.48324,120.99891,12.52324",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099077306860: \"a09b1de9-617d-4a7c-ae86-78d434beea9a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1699936
+        "gn:id":1699936,
+        "ovtr:id":"a09b1de9-617d-4a7c-ae86-78d434beea9a"
     },
     "wof:country":"PH",
     "wof:geomhash":"28d8af497e9669ee23309d48a69b7137",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293422439,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maysikap",
     "wof:parent_id":1108699215,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":120.7247,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415312235746: \"3705903c-c83f-4ad6-99cc-c00774e67768\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1730972,
+        "ovtr:id":"3705903c-c83f-4ad6-99cc-c00774e67768",
         "qs_pg:id":88535
     },
     "wof:country":"PH",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1125849277,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampusungan",
     "wof:parent_id":1108696795,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"123.44667,10.01333,123.48667,10.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8841836231845: \"402b08ac-136c-4abf-ba23-20043be48785\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1708489
+        "gn:id":1708489,
+        "ovtr:id":"402b08ac-136c-4abf-ba23-20043be48785"
     },
     "wof:country":"PH",
     "wof:geomhash":"2bf635eaa635975893d1cdac91cf1a68",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242860089,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kulabtingon",
     "wof:parent_id":1108697543,
     "wof:placetype":"locality",

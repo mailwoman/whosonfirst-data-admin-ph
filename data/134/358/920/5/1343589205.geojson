@@ -28,6 +28,12 @@
     "lbl:bbox":"122.07194,12.91222,122.11194,12.95222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8036055825209: \"f8ba8fe5-35b0-4d59-a8bd-4c8ea69b98ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711927
+        "gn:id":1711927,
+        "ovtr:id":"f8ba8fe5-35b0-4d59-a8bd-4c8ea69b98ae"
     },
     "wof:country":"PH",
     "wof:geomhash":"583eb9b5c6c2f08fdee3806e0afa70de",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343589205,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hambian",
     "wof:parent_id":1108696895,
     "wof:placetype":"locality",

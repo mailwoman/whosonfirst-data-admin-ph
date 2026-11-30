@@ -29,6 +29,12 @@
     "lbl:bbox":"125.05778,10.22694,125.09778,10.26694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8319301970633: \"57250bbe-b4ef-4caa-adc4-e61936a0eb0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1703927
+        "gn:id":1703927,
+        "ovtr:id":"57250bbe-b4ef-4caa-adc4-e61936a0eb0f"
     },
     "wof:country":"PH",
     "wof:geomhash":"c308f33c215585c4cfe18e89c0d8f0e0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209611857,
-    "wof:lastmodified":1566680656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magcasag",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.71528,8.21528,124.75528,8.25528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8126243490898: \"c230c0aa-504f-40f6-9867-995a79656f45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6569619
+        "gn:id":6569619,
+        "ovtr:id":"c230c0aa-504f-40f6-9867-995a79656f45"
     },
     "wof:country":"PH",
     "wof:geomhash":"9cd21bb4cd198a3e597f3a2f2832cce2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326508545,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Vincente",
     "wof:parent_id":1108696963,
     "wof:placetype":"locality",

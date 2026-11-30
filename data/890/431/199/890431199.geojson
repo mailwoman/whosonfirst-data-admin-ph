@@ -16,6 +16,12 @@
     "lbl:bbox":"125.04139,11.81972,125.08139,11.85972",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406430736133: \"34e99164-1169-4b58-9254-28c9fad93919\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,6 +44,7 @@
     "wof:concordances":{
         "gn:id":1680566,
         "gp:id":1189848,
+        "ovtr:id":"34e99164-1169-4b58-9254-28c9fad93919",
         "qs_pg:id":133940
     },
     "wof:country":"PH",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890431199,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tutubigan",
     "wof:parent_id":1108698817,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"122.3619,13.9743,122.4019,14.0143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8357473559229: \"c5874ccf-88ce-44af-a1e9-f73b30ff3515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709884
+        "gn:id":1709884,
+        "ovtr:id":"c5874ccf-88ce-44af-a1e9-f73b30ff3515"
     },
     "wof:country":"PH",
     "wof:geomhash":"bf140c639c0202336326dd4ac9172cfe",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243592285,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabugwang",
     "wof:parent_id":1108699611,
     "wof:placetype":"locality",

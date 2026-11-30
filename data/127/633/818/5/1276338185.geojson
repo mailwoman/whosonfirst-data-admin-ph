@@ -28,6 +28,12 @@
     "lbl:bbox":"120.48779,15.88007,120.52779,15.92007",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615005009135: \"6fb667bf-8cea-4765-9911-f9248b8301f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8540964
+        "gn:id":8540964,
+        "ovtr:id":"6fb667bf-8cea-4765-9911-f9248b8301f4"
     },
     "wof:country":"PH",
     "wof:geomhash":"05d39ccbbb3d23967814bfa6c3a88896",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276338185,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nacapian",
     "wof:parent_id":1108698297,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.1492,9.7985,124.1892,9.8385",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406392709459: \"ea8cd76f-1f45-45cd-ad0f-4295e19ceabf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7443450
+        "gn:id":7443450,
+        "ovtr:id":"ea8cd76f-1f45-45cd-ad0f-4295e19ceabf"
     },
     "wof:country":"PH",
     "wof:geomhash":"6e20acd5c0a2bb4d87cde44e165a3be3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242663311,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamboan",
     "wof:parent_id":1108697293,
     "wof:placetype":"locality",

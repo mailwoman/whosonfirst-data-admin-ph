@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0291,11.3507,123.0691,11.3907",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8281514601635: \"db8aa6b3-072e-48d3-b212-f0618eef0353\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1683803
+        "gn:id":1683803,
+        "ovtr:id":"db8aa6b3-072e-48d3-b212-f0618eef0353"
     },
     "wof:country":"PH",
     "wof:geomhash":"61dae7967d450b20b6b70c70f7d70897",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209103367,
-    "wof:lastmodified":1566680779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taloato",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

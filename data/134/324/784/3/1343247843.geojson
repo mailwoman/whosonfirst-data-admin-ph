@@ -28,6 +28,12 @@
     "lbl:bbox":"123.84938,9.69234,123.88938,9.73234",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8924711183206: \"b2dc63f8-76f7-4d59-8831-f819f074fe9d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8539550
+        "gn:id":8539550,
+        "ovtr:id":"b2dc63f8-76f7-4d59-8831-f819f074fe9d"
     },
     "wof:country":"PH",
     "wof:geomhash":"a6530a0868d731e0927ee786f46a710f",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343247843,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Upper De La Paz",
     "wof:parent_id":1108697395,
     "wof:placetype":"locality",

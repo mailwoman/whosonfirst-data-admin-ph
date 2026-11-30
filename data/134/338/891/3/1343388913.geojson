@@ -28,6 +28,12 @@
     "lbl:bbox":"122.8933,10.1536,122.9333,10.1936",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8096220213625: \"e3e9a796-c714-44fd-8a54-98339cf19160\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8301048
+        "gn:id":8301048,
+        "ovtr:id":"e3e9a796-c714-44fd-8a54-98339cf19160"
     },
     "wof:country":"PH",
     "wof:geomhash":"f4eb4801366fff008e04fbea68fc8d02",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343388913,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabanbanan",
     "wof:parent_id":1108697713,
     "wof:placetype":"locality",

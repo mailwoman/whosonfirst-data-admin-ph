@@ -28,6 +28,12 @@
     "lbl:bbox":"122.975,13.6674,123.015,13.7074",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092766830736: \"85c38ccf-636a-4e40-8afe-f19763f395ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1721920
+        "gn:id":1721920,
+        "ovtr:id":"85c38ccf-636a-4e40-8afe-f19763f395ca"
     },
     "wof:country":"PH",
     "wof:geomhash":"dd91a29097f51a42485790389a599854",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209909283,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cabaloba",
     "wof:parent_id":1108698069,
     "wof:placetype":"locality",

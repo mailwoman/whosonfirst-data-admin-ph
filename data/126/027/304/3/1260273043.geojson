@@ -29,6 +29,12 @@
     "lbl:bbox":"125.41472,11.94333,125.45472,11.98333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8572935758928: \"19f8d4eb-357e-42da-a5b6-f4204354e1c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718202
+        "gn:id":1718202,
+        "ovtr:id":"19f8d4eb-357e-42da-a5b6-f4204354e1c1"
     },
     "wof:country":"PH",
     "wof:geomhash":"42ad1891ddf2a54722cc5499a142c3d1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260273043,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casangaya",
     "wof:parent_id":1108697241,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"122.0238,14.1181,122.0638,14.1581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8733658416968: \"01285500-3612-4993-b25c-27a9d303741c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1679876
+        "gn:id":1679876,
+        "ovtr:id":"01285500-3612-4993-b25c-27a9d303741c"
     },
     "wof:country":"PH",
     "wof:geomhash":"f277b9fc89b460eb55589affc535ca8b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360127053,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villanorte",
     "wof:parent_id":1108696583,
     "wof:placetype":"locality",

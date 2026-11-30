@@ -27,6 +27,12 @@
     "lbl:bbox":"120.88884,5.50571,120.92884,5.54571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8810203814033: \"a12045ed-2c0b-4c51-aabd-034565f341cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1692438
+        "gn:id":1692438,
+        "ovtr:id":"a12045ed-2c0b-4c51-aabd-034565f341cb"
     },
     "wof:country":"PH",
     "wof:geomhash":"67db91e9b5c6c3ee2b9e4020880d4fd8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1226616413,
-    "wof:lastmodified":1566683144,
+    "wof:lastmodified":1796066469,
     "wof:name":"Punongan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

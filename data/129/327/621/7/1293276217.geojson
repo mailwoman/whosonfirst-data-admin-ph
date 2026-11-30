@@ -28,6 +28,12 @@
     "lbl:bbox":"123.3181,7.8561,123.3581,7.8961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020504344242: \"8102ce85-5558-4394-97c5-2b2e80453e98\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1958459
+        "gn:id":1958459,
+        "ovtr:id":"8102ce85-5558-4394-97c5-2b2e80453e98"
     },
     "wof:country":"PH",
     "wof:geomhash":"3578c3edaca22378cbf967f2d8ca3f64",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293276217,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapidian",
     "wof:parent_id":890429639,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.5018,17.9776,120.5418,18.0176",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483473280040: \"9f5b9079-437a-4585-8032-2a5f680e1564\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625827
+        "gn:id":7625827,
+        "ovtr:id":"9f5b9079-437a-4585-8032-2a5f680e1564"
     },
     "wof:country":"PH",
     "wof:geomhash":"1dca6ab852fa572aa9e0750794f857b3",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259697507,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Angapang Norte",
     "wof:parent_id":1108697411,
     "wof:placetype":"locality",

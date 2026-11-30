@@ -28,6 +28,12 @@
     "lbl:bbox":"120.34006,17.58127,120.38006,17.62127",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940147335722: \"9be0324c-121c-4898-90a4-a61ec39168b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8374931
+        "gn:id":8374931,
+        "ovtr:id":"9be0324c-121c-4898-90a4-a61ec39168b4"
     },
     "wof:country":"PH",
     "wof:geomhash":"7d6f4320d0742c7541f6d3aa8bb78296",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259797325,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galawaan",
     "wof:parent_id":1108699341,
     "wof:placetype":"locality",

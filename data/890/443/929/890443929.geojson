@@ -16,6 +16,12 @@
     "lbl:bbox":"120.3725,14.54111,120.4125,14.58111",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315338668426: \"12b65560-e02b-4716-8ec4-153fb5811008\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,6 +44,7 @@
     "wof:concordances":{
         "gn:id":1687058,
         "gp:id":1193225,
+        "ovtr:id":"12b65560-e02b-4716-8ec4-153fb5811008",
         "qs_pg:id":1032254
     },
     "wof:country":"PH",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890443929,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saysain",
     "wof:parent_id":1108696777,
     "wof:placetype":"locality",

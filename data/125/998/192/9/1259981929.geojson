@@ -28,6 +28,12 @@
     "lbl:bbox":"121.03,16.58,121.07,16.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8075690971651: \"c09e19ca-cc53-4b91-b1e8-1feb9bd6649c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1717088
+        "gn:id":1717088,
+        "ovtr:id":"c09e19ca-cc53-4b91-b1e8-1feb9bd6649c"
     },
     "wof:country":"PH",
     "wof:geomhash":"ce236d155525d520de54b0ac2263a1c7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259981929,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Comandag",
     "wof:parent_id":1108696661,
     "wof:placetype":"locality",

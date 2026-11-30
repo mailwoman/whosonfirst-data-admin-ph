@@ -28,6 +28,12 @@
     "lbl:bbox":"120.4593,17.3777,120.4993,17.4177",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500479013780: \"ca913487-96c7-4310-a98f-f327934aa638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1698254
+        "gn:id":1698254,
+        "ovtr:id":"ca913487-96c7-4310-a98f-f327934aa638"
     },
     "wof:country":"PH",
     "wof:geomhash":"845e1b3d6108679a6ef16ce61ef6b190",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226051749,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nanguneg",
     "wof:parent_id":1108698555,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"123.6656,8.0354,123.7056,8.0754",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886476029467: \"51623a8d-b2fc-4e12-922c-80e200c31ea7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1693543
+        "gn:id":1693543,
+        "ovtr:id":"51623a8d-b2fc-4e12-922c-80e200c31ea7"
     },
     "wof:country":"PH",
     "wof:geomhash":"937cfc37955635a4cab20c5cbd1f05a7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1209894483,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinansalan",
     "wof:parent_id":890429615,
     "wof:placetype":"locality",

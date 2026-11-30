@@ -28,6 +28,12 @@
     "lbl:bbox":"122.7274,11.3689,122.7674,11.4089",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8392718122075: \"54a6a70b-bc65-41aa-aeaa-fd0d977231c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1731909
+        "gn:id":1731909,
+        "ovtr:id":"54a6a70b-bc65-41aa-aeaa-fd0d977231c5"
     },
     "wof:country":"PH",
     "wof:geomhash":"e926679a5833c481f326a873311c6cc8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1225837013,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agtanguay",
     "wof:parent_id":1108697441,
     "wof:placetype":"locality",

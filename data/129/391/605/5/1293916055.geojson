@@ -28,12 +28,51 @@
     "lbl:bbox":"121.06006,14.6769,121.10006,14.7169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Persemakmuran language=ind privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:ind_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Milletler Toplulu\u011fu language=tur privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:tur_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=\u5171\u540c\u9ad4 language=zho privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:zho_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Samvelde language=nor privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:nor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Jumuiya language=swa privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:swa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=\u0643\u0648\u0645\u0646\u0648\u0644\u062b language=ara privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:ara_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=\u0e40\u0e04\u0e23\u0e37\u0e2d\u0e08\u0e31\u0e01\u0e23\u0e20\u0e1e language=tha privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:tha_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=\u0baa\u0bca\u0ba4\u0bc1\u0ba8\u0bb2\u0bb5\u0bbe\u0baf\u0bae\u0bcd language=tam privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:tam_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Komanwel language=msa privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:msa_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1293916055 name=Komonwelt language=tgl privateuse=preferred: \"The foreign-language names are translations of the political term \"commonwealth\", not names of the Quezon City barangay.\"",
+            "property":"name:tgl_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
-    "name:ara_x_preferred":[
-        "\u0643\u0648\u0645\u0646\u0648\u0644\u062b"
-    ],
     "name:ast_x_preferred":[
         "Commonwealth"
     ],
@@ -46,9 +85,6 @@
     "name:hin_x_preferred":[
         "\u0915\u0949\u092e\u0928\u0935\u0947\u0932\u094d\u0925"
     ],
-    "name:ind_x_preferred":[
-        "Persemakmuran"
-    ],
     "name:ita_x_preferred":[
         "Commonwealth"
     ],
@@ -58,35 +94,11 @@
     "name:kor_x_preferred":[
         "\ucf54\uba3c\uc6f0\uc2a4"
     ],
-    "name:msa_x_preferred":[
-        "Komanwel"
-    ],
-    "name:nor_x_preferred":[
-        "Samvelde"
-    ],
     "name:spa_x_preferred":[
         "Commonwealth"
     ],
     "name:srp_x_preferred":[
         "\u041a\u043e\u043c\u043e\u043d\u0432\u0435\u043b\u0442"
-    ],
-    "name:swa_x_preferred":[
-        "Jumuiya"
-    ],
-    "name:tam_x_preferred":[
-        "\u0baa\u0bca\u0ba4\u0bc1\u0ba8\u0bb2\u0bb5\u0bbe\u0baf\u0bae\u0bcd"
-    ],
-    "name:tgl_x_preferred":[
-        "Komonwelt"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e04\u0e23\u0e37\u0e2d\u0e08\u0e31\u0e01\u0e23\u0e20\u0e1e"
-    ],
-    "name:tur_x_preferred":[
-        "Milletler Toplulu\u011fu"
-    ],
-    "name:zho_x_preferred":[
-        "\u5171\u540c\u9ad4"
     ],
     "src:geom":"geonames",
     "wof:belongsto":[
@@ -111,7 +123,7 @@
         }
     ],
     "wof:id":1293916055,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Commonwealth",
     "wof:parent_id":1159397243,
     "wof:placetype":"locality",

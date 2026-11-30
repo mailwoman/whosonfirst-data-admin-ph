@@ -28,6 +28,12 @@
     "lbl:bbox":"124.4045,11.0535,124.4445,11.0935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8065498658746: \"7092c720-45a0-4fc3-9410-b1b1c7d9e219\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1681803
+        "gn:id":1681803,
+        "ovtr:id":"7092c720-45a0-4fc3-9410-b1b1c7d9e219"
     },
     "wof:country":"PH",
     "wof:geomhash":"acc33b9b91548322bda7de3d071c6291",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242662237,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tinobdan",
     "wof:parent_id":1108698751,
     "wof:placetype":"locality",

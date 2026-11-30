@@ -28,6 +28,12 @@
     "lbl:bbox":"121.4684,15.7934,121.5084,15.8334",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8058008825263: \"22574e2f-3df3-4721-a617-5e9e8c3c3c78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7625723
+        "gn:id":7625723,
+        "ovtr:id":"22574e2f-3df3-4721-a617-5e9e8c3c3c78"
     },
     "wof:country":"PH",
     "wof:geomhash":"afb0d845c7a5a008cd8204c169281dc8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360086139,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bannaoag",
     "wof:parent_id":1108698393,
     "wof:placetype":"locality",

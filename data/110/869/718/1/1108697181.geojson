@@ -20,6 +20,13 @@
     "lbl:longitude":124.552438,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6569685: \"Cagayan De Oro City\tADM3\tPH\tadmin1 10\tadmin2 43\"",
+            "property":"wof:parent_id",
+            "url":"https://www.geonames.org/6569685"
+        }
+    ],
     "meso:admin_1":"MISAMIS ORIENTAL",
     "meso:admin_1r":"NORTHERN MINDANAO REGION",
     "meso:diss_me":"CAGAYAN DE ORO CITYMISAMIS ORIENTAL",
@@ -55,9 +62,9 @@
     "statoids:timezone":"+8",
     "statoids:type":"municipality",
     "wof:belongsto":[
-        102191569,
         85632509,
-        85676323,
+        85676249,
+        102191569,
         9895008400
     ],
     "wof:breaches":[],
@@ -74,13 +81,13 @@
             "country_id":85632509,
             "county_id":1108697181,
             "macroregion_id":9895008400,
-            "region_id":85676323
+            "region_id":85676249
         }
     ],
     "wof:id":1108697181,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cagayan De Oro City",
-    "wof:parent_id":85676323,
+    "wof:parent_id":85676249,
     "wof:placetype":"county",
     "wof:repo":"whosonfirst-data-admin-ph",
     "wof:superseded_by":[],

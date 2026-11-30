@@ -28,6 +28,12 @@
     "lbl:bbox":"124.46333,12.49667,124.50333,12.53667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8072815944434: \"9d298b59-8f3e-4752-824f-ea8f7b50674b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712879
+        "gn:id":1712879,
+        "ovtr:id":"9d298b59-8f3e-4752-824f-ea8f7b50674b"
     },
     "wof:country":"PH",
     "wof:geomhash":"99c0ae300b284b8b8e933e961747e75b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276141769,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gingarog",
     "wof:parent_id":1108699213,
     "wof:placetype":"locality",

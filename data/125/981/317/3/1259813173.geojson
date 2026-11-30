@@ -29,6 +29,12 @@
     "lbl:bbox":"123.0894,10.4698,123.1294,10.5098",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115535000423: \"6384ab71-0d57-442a-8961-dc038d0ceb2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702287
+        "gn:id":1702287,
+        "ovtr:id":"6384ab71-0d57-442a-8961-dc038d0ceb2e"
     },
     "wof:country":"PH",
     "wof:geomhash":"502f35442da975eb4491cba408cf558b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1259813173,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mambucal",
     "wof:parent_id":1108696787,
     "wof:placetype":"locality",

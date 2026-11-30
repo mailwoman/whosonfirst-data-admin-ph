@@ -28,6 +28,12 @@
     "lbl:bbox":"123.4728,13.07,123.5128,13.11",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8386484072085: \"5929475b-7092-4975-bf38-737b50c95df7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7639649
+        "gn:id":7639649,
+        "ovtr:id":"5929475b-7092-4975-bf38-737b50c95df7"
     },
     "wof:country":"PH",
     "wof:geomhash":"c8c68e36e5dc700685aedb476b4ab2fa",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276767371,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogicao Interior",
     "wof:parent_id":1108698909,
     "wof:placetype":"locality",

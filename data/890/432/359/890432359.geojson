@@ -16,6 +16,12 @@
     "lbl:bbox":"120.4263,16.2433,120.4663,16.2833",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394937992628: \"224c2881-d495-404b-b286-d3471000acbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -44,6 +50,7 @@
     "wof:concordances":{
         "gn:id":1718236,
         "gp:id":91426105,
+        "ovtr:id":"224c2881-d495-404b-b286-d3471000acbe",
         "qs_pg:id":135462
     },
     "wof:country":"PH",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":890432359,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caronoan West",
     "wof:parent_id":1108699435,
     "wof:placetype":"locality",

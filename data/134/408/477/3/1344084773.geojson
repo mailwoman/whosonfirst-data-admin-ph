@@ -28,6 +28,12 @@
     "lbl:bbox":"121.9223,12.2865,121.9623,12.3265",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8421215469045: \"df6a5dcb-82ac-46bc-bdbb-68bf416e32bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712909
+        "gn:id":1712909,
+        "ovtr:id":"df6a5dcb-82ac-46bc-bdbb-68bf416e32bf"
     },
     "wof:country":"PH",
     "wof:geomhash":"3db3a88ca2092833f5cc0920b4da2adf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344084773,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ginagoman",
     "wof:parent_id":1108697591,
     "wof:placetype":"locality",

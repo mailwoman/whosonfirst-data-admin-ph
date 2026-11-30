@@ -29,6 +29,12 @@
     "lbl:bbox":"125.0825,11.77556,125.1225,11.81556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519470099965: \"13e344ec-7884-40c3-8a35-9b5d0ada5910\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1705557
+        "gn:id":1705557,
+        "ovtr:id":"13e344ec-7884-40c3-8a35-9b5d0ada5910"
     },
     "wof:country":"PH",
     "wof:geomhash":"f71cc4687d83f9f9c991252b6ed14e9d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343651627,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loquilocon",
     "wof:parent_id":1108698817,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.27639,8.27,124.31639,8.31",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108360859020: \"97f0e41f-47ff-4537-aa3f-0940ef679484\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1731256
+        "gn:id":1731256,
+        "ovtr:id":"97f0e41f-47ff-4537-aa3f-0940ef679484"
     },
     "wof:country":"PH",
     "wof:geomhash":"772c270bf956c4c17af5fc56a904a141",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259793311,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alubihon",
     "wof:parent_id":1108697749,
     "wof:placetype":"locality",

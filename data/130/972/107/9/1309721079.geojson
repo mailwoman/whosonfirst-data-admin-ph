@@ -28,6 +28,12 @@
     "lbl:bbox":"120.32666,15.88559,120.36666,15.92559",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8127167670025: \"8f94dd52-3a74-4550-9e30-312c68c6687e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8356138
+        "gn:id":8356138,
+        "ovtr:id":"8f94dd52-3a74-4550-9e30-312c68c6687e"
     },
     "wof:country":"PH",
     "wof:geomhash":"01032964f6d21be6a56b422ba419855a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309721079,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paitan-Panoypoy",
     "wof:parent_id":1108699125,
     "wof:placetype":"locality",

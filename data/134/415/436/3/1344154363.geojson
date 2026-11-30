@@ -29,6 +29,12 @@
     "lbl:bbox":"122.58,10.84667,122.62,10.88667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634189100177: \"c0c3d993-c82a-43b6-bd89-f012d32bbcef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1715363
+        "gn:id":1715363,
+        "ovtr:id":"c0c3d993-c82a-43b6-bd89-f012d32bbcef"
     },
     "wof:country":"PH",
     "wof:geomhash":"aa03908ea3228dbf03598f4f5164b733",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1344154363,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dauis Centro",
     "wof:parent_id":1108698575,
     "wof:placetype":"locality",

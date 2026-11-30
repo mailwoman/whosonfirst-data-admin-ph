@@ -28,6 +28,12 @@
     "lbl:bbox":"125.8677,7.2189,125.9077,7.2589",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577545517108: \"dd659af2-d8b3-41df-a4fe-39b9939fc99e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1703798
+        "gn:id":1703798,
+        "ovtr:id":"dd659af2-d8b3-41df-a4fe-39b9939fc99e"
     },
     "wof:country":"PH",
     "wof:geomhash":"1e14b6200c007b1f399abb1877caaf41",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310082923,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magpalway",
     "wof:parent_id":1108698803,
     "wof:placetype":"locality",

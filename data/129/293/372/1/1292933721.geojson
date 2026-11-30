@@ -28,6 +28,12 @@
     "lbl:bbox":"121.9833,12.5384,122.0233,12.5784",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497878948140: \"ddf6e54b-38c7-4609-907b-4007030903f4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1731937
+        "gn:id":1731937,
+        "ovtr:id":"ddf6e54b-38c7-4609-907b-4007030903f4"
     },
     "wof:country":"PH",
     "wof:geomhash":"976bbbd1d6bef9cc218707cffaa88b89",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292933721,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agpudlos",
     "wof:parent_id":1108699111,
     "wof:placetype":"locality",

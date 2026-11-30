@@ -29,6 +29,13 @@
     "lbl:bbox":"122.08027,11.72479,122.12027,11.76479",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 8299649: \"Pandan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8299649"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -279,7 +286,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1695555,
+        "gn:id":8299649,
         "gp:id":1199611,
         "qs_pg:id":272607,
         "wd:id":"Q492545",
@@ -310,7 +317,7 @@
         }
     ],
     "wof:id":421170923,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandan",
     "wof:parent_id":1108698775,
     "wof:placetype":"locality",

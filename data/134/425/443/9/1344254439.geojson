@@ -28,6 +28,12 @@
     "lbl:bbox":"122.43361,11.11752,122.47361,11.15752",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855353655984: \"2f2d9e8d-5a68-4e0a-b9bd-f38d17cb9121\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7412538
+        "gn:id":7412538,
+        "ovtr:id":"2f2d9e8d-5a68-4e0a-b9bd-f38d17cb9121"
     },
     "wof:country":"PH",
     "wof:geomhash":"483a3810cf8fea507fa07131bd68a223",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344254439,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toyongan",
     "wof:parent_id":1108697987,
     "wof:placetype":"locality",

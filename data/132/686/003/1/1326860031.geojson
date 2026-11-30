@@ -28,6 +28,12 @@
     "lbl:bbox":"123.1944,9.264,123.2344,9.304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641722707755: \"27e0cb38-3f15-4e01-9f0e-a783851c05ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1719599
+        "gn:id":1719599,
+        "ovtr:id":"27e0cb38-3f15-4e01-9f0e-a783851c05ed"
     },
     "wof:country":"PH",
     "wof:geomhash":"37e25feb3b852ada5741f9fd906dbc24",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326860031,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Campisa",
     "wof:parent_id":1108699835,
     "wof:placetype":"locality",

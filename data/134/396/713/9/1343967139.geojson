@@ -28,6 +28,12 @@
     "lbl:bbox":"120.40576,17.52198,120.44576,17.56198",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450807659703: \"d9cc8f5d-4450-4a8c-990f-22250a77a1c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8375017
+        "gn:id":8375017,
+        "ovtr:id":"d9cc8f5d-4450-4a8c-990f-22250a77a1c7"
     },
     "wof:country":"PH",
     "wof:geomhash":"f7f31b9c402f885635045297800d399d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343967139,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nagpanaon",
     "wof:parent_id":1108697259,
     "wof:placetype":"locality",

@@ -16,6 +16,16 @@
     "lbl:longitude":121.029966,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1141907271 name=NCR language=eng privateuse=unknown: \"'NCR' and '\u56fd\u5bb6\u9996\u90fd\u533a' (National Capital Region) name the region that contains Quezon City, not the city.\"",
+            "property":"name:eng_x_unknown"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1141907271 name=\u56fd\u5bb6\u9996\u90fd\u533a language=zho privateuse=variant: \"'NCR' and '\u56fd\u5bb6\u9996\u90fd\u533a' (National Capital Region) name the region that contains Quezon City, not the city.\"",
+            "property":"name:zho_x_variant"
+        }
+    ],
     "meso:name_local":"Quezon City",
     "mps:latitude":14.684964,
     "mps:longitude":121.079949,
@@ -121,9 +131,6 @@
     ],
     "name:eng_x_preferred":[
         "Quezon City"
-    ],
-    "name:eng_x_unknown":[
-        "NCR"
     ],
     "name:eng_x_variant":[
         "Quezon City"
@@ -488,9 +495,6 @@
     "name:zho_x_preferred":[
         "\u594e\u677e\u5e02"
     ],
-    "name:zho_x_variant":[
-        "\u56fd\u5bb6\u9996\u90fd\u533a"
-    ],
     "name:zul_x_preferred":[
         "Quezon City"
     ],
@@ -695,7 +699,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quezon City",
     "wof:parent_id":1159397243,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"121.3782,16.3572,121.4182,16.3972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829998310577: \"224ea534-851e-448b-8654-364c6cb514ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7618854
+        "gn:id":7618854,
+        "ovtr:id":"224ea534-851e-448b-8654-364c6cb514ba"
     },
     "wof:country":"PH",
     "wof:geomhash":"5c803b490b77148a503dad74d618b418",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343769973,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binugawan",
     "wof:parent_id":1108697903,
     "wof:placetype":"locality",

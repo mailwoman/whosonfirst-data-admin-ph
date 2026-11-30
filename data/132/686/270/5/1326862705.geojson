@@ -28,6 +28,12 @@
     "lbl:bbox":"123.1707,10.021,123.2107,10.061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8966363346438: \"002c82d6-d717-452d-a1bb-82d65125776c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702270
+        "gn:id":1702270,
+        "ovtr:id":"002c82d6-d717-452d-a1bb-82d65125776c"
     },
     "wof:country":"PH",
     "wof:geomhash":"f2292a6c9d947c537764b4170e720e98",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326862705,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mambolod",
     "wof:parent_id":1108697943,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.37667,7.23583,124.41667,7.27583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8515750753738: \"51e6b8c2-6d14-4819-bc5a-2e3454146256\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1727116
+        "gn:id":1727116,
+        "ovtr:id":"51e6b8c2-6d14-4819-bc5a-2e3454146256"
     },
     "wof:country":"PH",
     "wof:geomhash":"6e1a284da35e2c651aa484c806304bed",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310092481,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banocagon",
     "wof:parent_id":1108698869,
     "wof:placetype":"locality",

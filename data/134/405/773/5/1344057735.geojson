@@ -28,6 +28,12 @@
     "lbl:bbox":"121.0291,15.2685,121.0691,15.3085",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8999207753846: \"0ecc7066-0e85-42c5-abaf-c89ba39cee07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8542001
+        "gn:id":8542001,
+        "ovtr:id":"0ecc7066-0e85-42c5-abaf-c89ba39cee07"
     },
     "wof:country":"PH",
     "wof:geomhash":"21f7a874169b1620a10be6d5d7645706",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344057735,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makabaclay",
     "wof:parent_id":1108697611,
     "wof:placetype":"locality",

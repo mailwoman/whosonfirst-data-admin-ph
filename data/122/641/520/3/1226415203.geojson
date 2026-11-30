@@ -28,6 +28,12 @@
     "lbl:bbox":"121.1505,17.4769,121.1905,17.5169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669322053583: \"588065ee-d149-4e7f-a737-e0eb9ddbc3da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1722996
+        "gn:id":1722996,
+        "ovtr:id":"588065ee-d149-4e7f-a737-e0eb9ddbc3da"
     },
     "wof:country":"PH",
     "wof:geomhash":"a8a61224ca06cdf0f2652aca6099ab5c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226415203,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulalayao",
     "wof:parent_id":1108696823,
     "wof:placetype":"locality",

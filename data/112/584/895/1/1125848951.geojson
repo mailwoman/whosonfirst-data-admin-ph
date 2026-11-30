@@ -18,6 +18,12 @@
     "lbl:longitude":124.4154,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757576001201: \"7ead318e-61a9-433d-be2e-0b94935c83bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1727015,
+        "ovtr:id":"7ead318e-61a9-433d-be2e-0b94935c83bf",
         "qs_pg:id":88362
     },
     "wof:country":"PH",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1125848951,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bantiqui",
     "wof:parent_id":1108697785,
     "wof:placetype":"locality",

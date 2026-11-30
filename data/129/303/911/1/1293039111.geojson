@@ -28,6 +28,12 @@
     "lbl:bbox":"121.40677,13.95036,121.44677,13.99036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623523000786: \"81672c12-d2c7-4d19-8fae-87acd70c334c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8336149
+        "gn:id":8336149,
+        "ovtr:id":"81672c12-d2c7-4d19-8fae-87acd70c334c"
     },
     "wof:country":"PH",
     "wof:geomhash":"97f95d41688d22f86a47a8af62bcb88b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293039111,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masalukot Dos",
     "wof:parent_id":1108697245,
     "wof:placetype":"locality",

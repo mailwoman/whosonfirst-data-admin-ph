@@ -28,6 +28,12 @@
     "lbl:bbox":"123.3263,9.5556,123.3663,9.5956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8391567499967: \"75cef08c-c615-4fc5-b801-d5f26e59d0fa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709513
+        "gn:id":1709513,
+        "ovtr:id":"75cef08c-c615-4fc5-b801-d5f26e59d0fa"
     },
     "wof:country":"PH",
     "wof:geomhash":"0e2ad64d4fcf5375d1a83176fef439ef",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259468741,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kambagte",
     "wof:parent_id":1108697647,
     "wof:placetype":"locality",

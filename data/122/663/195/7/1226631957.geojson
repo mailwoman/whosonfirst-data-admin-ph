@@ -28,6 +28,12 @@
     "lbl:bbox":"123.4019,10.0377,123.4419,10.0777",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970908943264: \"1655c0c9-00d6-4254-a47d-f07903ebe162\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709747
+        "gn:id":1709747,
+        "ovtr:id":"1655c0c9-00d6-4254-a47d-f07903ebe162"
     },
     "wof:country":"PH",
     "wof:geomhash":"503986f0dd983fca2caf1fbb3a40de5b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226631957,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalaboon",
     "wof:parent_id":1108697543,
     "wof:placetype":"locality",

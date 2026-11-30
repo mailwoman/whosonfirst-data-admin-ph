@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0561,11.1922,123.0961,11.2322",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500912381102: \"e6c03196-0e46-4565-bd6a-1394434b5d46\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710317
+        "gn:id":1710317,
+        "ovtr:id":"e6c03196-0e46-4565-bd6a-1394434b5d46"
     },
     "wof:country":"PH",
     "wof:geomhash":"5277857772f3d903afe97dddbb0ac949",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293197879,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jamulauon",
     "wof:parent_id":1108697371,
     "wof:placetype":"locality",

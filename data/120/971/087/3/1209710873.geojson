@@ -28,6 +28,12 @@
     "lbl:bbox":"124.81333,11.44667,124.85333,11.48667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8939577334520: \"4a4d85bb-049a-41e4-8a4d-d0f3886f0b60\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1697864
+        "gn:id":1697864,
+        "ovtr:id":"4a4d85bb-049a-41e4-8a4d-d0f3886f0b60"
     },
     "wof:country":"PH",
     "wof:geomhash":"cc971c77056dd9fe04423734b02f23be",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209710873,
-    "wof:lastmodified":1566680606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Navatas Buti",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"125.9247,7.11,125.9647,7.15",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8406421708701: \"37a4ba34-da08-4a40-b6e1-fb553215b760\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1697580
+        "gn:id":1697580,
+        "ovtr:id":"37a4ba34-da08-4a40-b6e1-fb553215b760"
     },
     "wof:country":"PH",
     "wof:geomhash":"be0e4f5fe9866e49bf2fe3022d51304e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327421759,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nopnapan",
     "wof:parent_id":1108698803,
     "wof:placetype":"locality",

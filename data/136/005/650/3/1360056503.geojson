@@ -28,6 +28,12 @@
     "lbl:bbox":"125.95978,9.26298,125.99978,9.30298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8833273847031: \"09fe650f-9fe5-4b40-9c28-de47ece5852c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1724422
+        "gn:id":1724422,
+        "ovtr:id":"09fe650f-9fe5-4b40-9c28-de47ece5852c"
     },
     "wof:country":"PH",
     "wof:geomhash":"ded63fd5fd5759f837fa8bfe6b3381a3",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1360056503,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bogsokan",
     "wof:parent_id":1108698225,
     "wof:placetype":"locality",

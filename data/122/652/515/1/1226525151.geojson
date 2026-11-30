@@ -28,6 +28,12 @@
     "lbl:bbox":"121.22794,17.07585,121.26794,17.11585",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8607425392737: \"645a5a1e-5b94-4aa6-a4fe-cb8c9143a86d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1731294
+        "gn:id":1731294,
+        "ovtr:id":"645a5a1e-5b94-4aa6-a4fe-cb8c9143a86d"
     },
     "wof:country":"PH",
     "wof:geomhash":"efa03b3deb5f1bd2632b10054fae2a14",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226525151,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alanogan",
     "wof:parent_id":1108698565,
     "wof:placetype":"locality",

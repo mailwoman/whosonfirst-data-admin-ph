@@ -28,6 +28,12 @@
     "lbl:bbox":"123.01333,13.58,123.05333,13.62",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8711170118741: \"a20d29ea-6794-46fb-ab81-77a7ae196fa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1729192
+        "gn:id":1729192,
+        "ovtr:id":"a20d29ea-6794-46fb-ab81-77a7ae196fa9"
     },
     "wof:country":"PH",
     "wof:geomhash":"37e0b9af26cfc337165445af2e9c8477",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226535333,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagamilon",
     "wof:parent_id":1108698761,
     "wof:placetype":"locality",

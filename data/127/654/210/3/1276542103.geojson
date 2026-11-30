@@ -29,6 +29,12 @@
     "lbl:bbox":"123.60651,12.22964,123.64651,12.26964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073829881906: \"edf6f073-226f-48c5-9b56-c73caead3804\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1705732
+        "gn:id":1705732,
+        "ovtr:id":"edf6f073-226f-48c5-9b56-c73caead3804"
     },
     "wof:country":"PH",
     "wof:geomhash":"0fb2f9ff13591df3b1a0cfd914f2119d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276542103,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lumucloc",
     "wof:parent_id":1108698487,
     "wof:placetype":"locality",

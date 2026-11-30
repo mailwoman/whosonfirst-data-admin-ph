@@ -28,6 +28,12 @@
     "lbl:bbox":"125.16306,9.03306,125.20306,9.07306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082669657871: \"6f124aad-b54f-4a7c-ba1f-8e76fc19f4bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1715886
+        "gn:id":1715886,
+        "ovtr:id":"6f124aad-b54f-4a7c-ba1f-8e76fc19f4bb"
     },
     "wof:country":"PH",
     "wof:geomhash":"74886ec2a2cb91b6a9e011ff69f8ef49",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327422295,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Damayohan",
     "wof:parent_id":1108698251,
     "wof:placetype":"locality",

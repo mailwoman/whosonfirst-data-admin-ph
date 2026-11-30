@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6237,18.0039,120.6637,18.0439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8175696095148: \"cd40abc1-c361-4559-9292-d57d141fa237\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426115
+        "gn:id":7426115,
+        "ovtr:id":"cd40abc1-c361-4559-9292-d57d141fa237"
     },
     "wof:country":"PH",
     "wof:geomhash":"21800114bfc73cb07b68ce35526eb15c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276231283,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bininggan",
     "wof:parent_id":1108698389,
     "wof:placetype":"locality",

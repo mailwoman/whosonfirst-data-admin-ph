@@ -28,6 +28,12 @@
     "lbl:bbox":"122.2941,11.6771,122.3341,11.7171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661434985548: \"5e360a44-73c7-41eb-abca-bedf13cb9c07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718241
+        "gn:id":1718241,
+        "ovtr:id":"5e360a44-73c7-41eb-abca-bedf13cb9c07"
     },
     "wof:country":"PH",
     "wof:geomhash":"18005eca65fbe2ebac9eb4e6a83cb1bf",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276544177,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karugdug",
     "wof:parent_id":1108698681,
     "wof:placetype":"locality",

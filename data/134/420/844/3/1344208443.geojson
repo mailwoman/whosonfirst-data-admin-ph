@@ -28,6 +28,12 @@
     "lbl:bbox":"121.18987,14.42425,121.22987,14.46425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8013795636358: \"6abdbd86-2e6e-43d7-89df-7a45dfbbd207\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1706342
+        "gn:id":1706342,
+        "ovtr:id":"6abdbd86-2e6e-43d7-89df-7a45dfbbd207"
     },
     "wof:country":"PH",
     "wof:geomhash":"78fe21571e5bae6d4c4fb271dabd3d72",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344208443,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limbonlimbon",
     "wof:parent_id":1108697005,
     "wof:placetype":"locality",

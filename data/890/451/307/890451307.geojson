@@ -16,6 +16,12 @@
     "lbl:bbox":"124.3847,11.2183,124.4247,11.2583",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495860284644: \"b4fa0cc8-e613-4de9-a448-cf1211d30500\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1712912,
         "gp:id":1193506,
+        "ovtr:id":"b4fa0cc8-e613-4de9-a448-cf1211d30500",
         "qs_pg:id":87794
     },
     "wof:country":"PH",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":890451307,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ginabuyan",
     "wof:parent_id":1108699863,
     "wof:placetype":"locality",

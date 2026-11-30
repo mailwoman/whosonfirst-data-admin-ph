@@ -28,6 +28,12 @@
     "lbl:bbox":"124.9111,11.3447,124.9511,11.3847",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8008027390897: \"c605b164-37c0-4193-9b02-f893b41a01ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1696492
+        "gn:id":1696492,
+        "ovtr:id":"c605b164-37c0-4193-9b02-f893b41a01ce"
     },
     "wof:country":"PH",
     "wof:geomhash":"f718965746dbc511390736c8df2083c7",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226642951,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagsolhogon",
     "wof:parent_id":1108696735,
     "wof:placetype":"locality",

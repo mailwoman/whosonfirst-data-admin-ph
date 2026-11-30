@@ -28,6 +28,12 @@
     "lbl:bbox":"125.2051,12.4295,125.2451,12.4695",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8699986776351: \"f1b97933-ca94-4564-89c2-6fcb766c63f1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1686495
+        "gn:id":1686495,
+        "ovtr:id":"f1b97933-ca94-4564-89c2-6fcb766c63f1"
     },
     "wof:country":"PH",
     "wof:geomhash":"bcccd0f3b77714d8d06a0d9e0cff5aff",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276969393,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sihagon",
     "wof:parent_id":1108698371,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6021,17.4214,120.6421,17.4614",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8433833785549: \"b74fca68-3216-4a9c-9fb8-5aa0613026e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427658
+        "gn:id":7427658,
+        "ovtr:id":"b74fca68-3216-4a9c-9fb8-5aa0613026e0"
     },
     "wof:country":"PH",
     "wof:geomhash":"05f5c5a7ca776e95449bc06775e54b22",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226014539,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lap-Labog",
     "wof:parent_id":1108699877,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.79333,11.11944,124.83333,11.15944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8328299327218: \"f0b07b41-9b4f-4a2b-80bb-85dc5fd894c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1687158
+        "gn:id":1687158,
+        "ovtr:id":"f0b07b41-9b4f-4a2b-80bb-85dc5fd894c5"
     },
     "wof:country":"PH",
     "wof:geomhash":"bb0b9f004d4ee068042d75e2a02b3a88",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360174593,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarisari",
     "wof:parent_id":1108697813,
     "wof:placetype":"locality",

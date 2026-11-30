@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6389,17.665,120.6789,17.705",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8822272542253: \"222579c4-ec8f-4570-8aac-471c53366ac8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1717672
+        "gn:id":1717672,
+        "ovtr:id":"222579c4-ec8f-4570-8aac-471c53366ac8"
     },
     "wof:country":"PH",
     "wof:geomhash":"edd65f2c046b3c67b0da22a98cb97002",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310274683,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caupasan",
     "wof:parent_id":1108697439,
     "wof:placetype":"locality",

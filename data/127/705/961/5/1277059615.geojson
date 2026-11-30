@@ -28,6 +28,12 @@
     "lbl:bbox":"122.01333,6.48,122.05333,6.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8799818453425: \"b4e9d7fd-3dff-40e3-a01c-b9b86468b03e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1680802
+        "gn:id":1680802,
+        "ovtr:id":"b4e9d7fd-3dff-40e3-a01c-b9b86468b03e"
     },
     "wof:country":"PH",
     "wof:geomhash":"e76918e649be7b5b1149059574e0b786",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277059615,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumajubong",
     "wof:parent_id":1108699567,
     "wof:placetype":"locality",

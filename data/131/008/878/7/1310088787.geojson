@@ -28,6 +28,12 @@
     "lbl:bbox":"121.89667,6.64667,121.93667,6.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8006320455414: \"689fc785-3343-4034-ad14-6ce7b4376029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728387
+        "gn:id":1728387,
+        "ovtr:id":"689fc785-3343-4034-ad14-6ce7b4376029"
     },
     "wof:country":"PH",
     "wof:geomhash":"172477445903b96471f257578ac753b2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310088787,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balatanai",
     "wof:parent_id":1108697997,
     "wof:placetype":"locality",

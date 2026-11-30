@@ -29,6 +29,12 @@
     "lbl:bbox":"123.99417,7.03167,124.03417,7.07167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8728322437512: \"fa75b3cd-05a5-4b11-b6aa-cb512ddd99ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1693542
+        "gn:id":1693542,
+        "ovtr:id":"fa75b3cd-05a5-4b11-b6aa-cb512ddd99ed"
     },
     "wof:country":"PH",
     "wof:geomhash":"d1e32a023bba23b26306e5fec05934d4",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326800931,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinansaran",
     "wof:parent_id":1108699823,
     "wof:placetype":"locality",

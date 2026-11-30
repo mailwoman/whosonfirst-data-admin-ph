@@ -16,6 +16,12 @@
     "lbl:bbox":"124.2165,9.7739,124.2565,9.8139",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8254504634499: \"e139b957-8ad8-4191-85c1-ef657982a5d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -60,6 +66,7 @@
     "wof:concordances":{
         "gn:id":1680093,
         "gp:id":1176903,
+        "ovtr:id":"e139b957-8ad8-4191-85c1-ef657982a5d7",
         "qs_pg:id":86312,
         "wk:page":"Valle Hermoso"
     },
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":890450215,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valle Hermoso",
     "wof:parent_id":1108697293,
     "wof:placetype":"locality",

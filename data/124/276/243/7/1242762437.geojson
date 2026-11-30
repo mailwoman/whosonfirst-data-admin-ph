@@ -28,6 +28,12 @@
     "lbl:bbox":"124.67528,12.33861,124.71528,12.37861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8179732215530: \"45566867-f9b8-4d16-ac9e-0d87e52d6356\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711849
+        "gn:id":1711849,
+        "ovtr:id":"45566867-f9b8-4d16-ac9e-0d87e52d6356"
     },
     "wof:country":"PH",
     "wof:geomhash":"752d912e8eb2407b148c42a4de0ee35d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242762437,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hebonawan",
     "wof:parent_id":1108698641,
     "wof:placetype":"locality",

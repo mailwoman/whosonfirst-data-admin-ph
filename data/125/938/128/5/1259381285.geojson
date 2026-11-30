@@ -28,6 +28,12 @@
     "lbl:bbox":"124.3638,13.7109,124.4038,13.7509",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8348281951416: \"348d2b9e-b58f-406a-bdde-4bb87f487734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1713011
+        "gn:id":1713011,
+        "ovtr:id":"348d2b9e-b58f-406a-bdde-4bb87f487734"
     },
     "wof:country":"PH",
     "wof:geomhash":"c152802d81f5f4b4b69c2d2182e321bf",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259381285,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Genitligan",
     "wof:parent_id":1108696897,
     "wof:placetype":"locality",

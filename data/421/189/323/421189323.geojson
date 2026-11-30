@@ -13,6 +13,12 @@
     "lbl:bbox":"124.5929,12.1779,124.6329,12.2179",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8659193084746: \"7a9c5bf1-9e29-41fc-b4dd-068fc7b886cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -249,6 +255,7 @@
     "wof:concordances":{
         "gn:id":8304921,
         "gp:id":1198273,
+        "ovtr:id":"7a9c5bf1-9e29-41fc-b4dd-068fc7b886cd",
         "qs_pg:id":40384,
         "wd:id":"Q175283"
     },
@@ -266,7 +273,7 @@
         }
     ],
     "wof:id":421189323,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Victoria",
     "wof:parent_id":1108697221,
     "wof:placetype":"locality",

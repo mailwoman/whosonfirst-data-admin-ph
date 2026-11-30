@@ -28,6 +28,12 @@
     "lbl:bbox":"122.3399,13.8399,122.3799,13.8799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8462366035578: \"11719160-1e24-418c-9666-944c4ff2d7b0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8300866
+        "gn:id":8300866,
+        "ovtr:id":"11719160-1e24-418c-9666-944c4ff2d7b0"
     },
     "wof:country":"PH",
     "wof:geomhash":"070a604d097d7756c2083a3d39be7bae",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310651899,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villageda",
     "wof:parent_id":1108698121,
     "wof:placetype":"locality",

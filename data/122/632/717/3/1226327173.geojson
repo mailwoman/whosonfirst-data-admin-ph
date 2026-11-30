@@ -28,6 +28,12 @@
     "lbl:bbox":"124.46528,12.27472,124.50528,12.31472",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8222756460753: \"8cc4c650-5bc0-4f00-bdfd-eb878a81df89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1704258
+        "gn:id":1704258,
+        "ovtr:id":"8cc4c650-5bc0-4f00-bdfd-eb878a81df89"
     },
     "wof:country":"PH",
     "wof:geomhash":"95e845055af6974bc470a43b5a04ac9a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226327173,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Macotingog",
     "wof:parent_id":1108697221,
     "wof:placetype":"locality",

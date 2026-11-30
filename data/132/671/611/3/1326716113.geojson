@@ -28,6 +28,12 @@
     "lbl:bbox":"123.5949,10.3394,123.6349,10.3794",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785749673832: \"c684d831-59ec-46a0-99fc-c67f75da6ebf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1724659
+        "gn:id":1724659,
+        "ovtr:id":"c684d831-59ec-46a0-99fc-c67f75da6ebf"
     },
     "wof:country":"PH",
     "wof:geomhash":"a37325ddbac4da18e188d8de92198389",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326716113,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bitoon",
     "wof:parent_id":1108699747,
     "wof:placetype":"locality",

@@ -13,6 +13,13 @@
     "lbl:bbox":"121.2089,14.466,121.2489,14.506",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1718426: \"Cardona\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1718426"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":9.0,
@@ -254,7 +261,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718425,
+        "gn:id":1718426,
         "gp:id":1169144,
         "qs_pg:id":88033,
         "wd:id":"Q106796",
@@ -280,7 +287,7 @@
         }
     ],
     "wof:id":421205331,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cardona",
     "wof:parent_id":1108697287,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"122.6727,11.0401,122.7127,11.0801",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872355067969: \"04c8ad0d-bfad-463c-8370-5e466fe5a073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710956
+        "gn:id":1710956,
+        "ovtr:id":"04c8ad0d-bfad-463c-8370-5e466fe5a073"
     },
     "wof:country":"PH",
     "wof:geomhash":"4a181cf80566f428aae9901498c36576",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226364091,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imvesad on",
     "wof:parent_id":1108699133,
     "wof:placetype":"locality",

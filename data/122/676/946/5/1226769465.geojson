@@ -28,6 +28,12 @@
     "lbl:bbox":"125.2347,12.2253,125.2747,12.2653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474916094749: \"899c33be-626e-43a2-9cae-0028c443de0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1719626
+        "gn:id":1719626,
+        "ovtr:id":"899c33be-626e-43a2-9cae-0028c443de0a"
     },
     "wof:country":"PH",
     "wof:geomhash":"79860d6277d4d4b3cce391f7e6c2cc85",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226769465,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Composion",
     "wof:parent_id":1108697829,
     "wof:placetype":"locality",

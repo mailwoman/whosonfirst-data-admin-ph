@@ -28,6 +28,12 @@
     "lbl:bbox":"123.6395,13.011,123.6795,13.051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8139927010108: \"549720ee-80c6-40d6-a41c-b981843f09dd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1687455
+        "gn:id":1687455,
+        "ovtr:id":"549720ee-80c6-40d6-a41c-b981843f09dd"
     },
     "wof:country":"PH",
     "wof:geomhash":"5dab6deec259ea303adcdcd852e6ed62",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226435385,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Vincente Grande",
     "wof:parent_id":1108698883,
     "wof:placetype":"locality",

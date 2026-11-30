@@ -28,6 +28,12 @@
     "lbl:bbox":"121.15344,16.89496,121.19344,16.93496",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8191011363230: \"2cf50b7f-458a-4273-948d-90caa1ad96ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1732216
+        "gn:id":1732216,
+        "ovtr:id":"2cf50b7f-458a-4273-948d-90caa1ad96ab"
     },
     "wof:country":"PH",
     "wof:geomhash":"d15f24d51855a5097ac1c690d733fcb7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343430741,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aduyungan",
     "wof:parent_id":1108696867,
     "wof:placetype":"locality",

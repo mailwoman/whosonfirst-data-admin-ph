@@ -29,6 +29,12 @@
     "lbl:bbox":"124.88,10.13,124.92,10.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171027555273: \"93eda52c-f3ee-4a97-954f-b4c96fcbf638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709797
+        "gn:id":1709797,
+        "ovtr:id":"93eda52c-f3ee-4a97-954f-b4c96fcbf638"
     },
     "wof:country":"PH",
     "wof:geomhash":"e46d6d0b42aa2f2c75542e0eed331398",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259876329,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kagnituan",
     "wof:parent_id":1108698181,
     "wof:placetype":"locality",

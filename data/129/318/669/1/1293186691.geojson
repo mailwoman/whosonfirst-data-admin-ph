@@ -28,6 +28,12 @@
     "lbl:bbox":"123.33848,9.78006,123.37848,9.82006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8596234018447: \"d3dbeada-eda8-467f-8530-b2bb4dd7f8bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728221
+        "gn:id":1728221,
+        "ovtr:id":"d3dbeada-eda8-467f-8530-b2bb4dd7f8bb"
     },
     "wof:country":"PH",
     "wof:geomhash":"825ab1ef71d73696f876519fa0bb9454",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293186691,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balhaan",
     "wof:parent_id":1108696613,
     "wof:placetype":"locality",

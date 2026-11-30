@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0549,9.0477,123.0949,9.0877",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375986712412: \"c8494e9a-cce3-45a3-8230-e87133014d7b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7415881
+        "gn:id":7415881,
+        "ovtr:id":"c8494e9a-cce3-45a3-8230-e87133014d7b"
     },
     "wof:country":"PH",
     "wof:geomhash":"34f139f0705588f1943cefda7b1e8ff4",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293233333,
-    "wof:lastmodified":1566679829,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malabohan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

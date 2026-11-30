@@ -18,6 +18,12 @@
     "lbl:longitude":124.29667,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8417152139688: \"59d9dd25-98f4-45da-bd21-63b2b4e1eb43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1711713,
+        "ovtr:id":"59d9dd25-98f4-45da-bd21-63b2b4e1eb43",
         "qs_pg:id":87744
     },
     "wof:country":"PH",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1125847769,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gimampang",
     "wof:parent_id":1108697771,
     "wof:placetype":"locality",

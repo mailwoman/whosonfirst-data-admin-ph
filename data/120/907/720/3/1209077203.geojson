@@ -28,6 +28,12 @@
     "lbl:bbox":"126.27759,8.7687,126.31759,8.8087",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8878941158980: \"659dcde7-0dae-4a61-8112-1785572a9638\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1730145
+        "gn:id":1730145,
+        "ovtr:id":"659dcde7-0dae-4a61-8112-1785572a9638"
     },
     "wof:country":"PH",
     "wof:geomhash":"5ae0fad75b49f48dcf4086a5a56d4d69",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209077203,
-    "wof:lastmodified":1566680477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arorogon",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

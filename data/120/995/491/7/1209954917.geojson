@@ -28,6 +28,12 @@
     "lbl:bbox":"122.0146,13.9277,122.0546,13.9677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8490132134493: \"12104ad7-ebc5-4f28-95b7-f6bc0566c524\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1720084
+        "gn:id":1720084,
+        "ovtr:id":"12104ad7-ebc5-4f28-95b7-f6bc0566c524"
     },
     "wof:country":"PH",
     "wof:geomhash":"b989f73503901c5bfea9b1c26301ae77",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1209954917,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calumaguim",
     "wof:parent_id":1108698923,
     "wof:placetype":"locality",

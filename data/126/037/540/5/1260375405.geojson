@@ -28,6 +28,12 @@
     "lbl:bbox":"124.7648,11.9831,124.8048,12.0231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970055473056: \"9c4fc9f0-15ad-4f82-b9f7-61f867f87690\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7540457
+        "gn:id":7540457,
+        "ovtr:id":"9c4fc9f0-15ad-4f82-b9f7-61f867f87690"
     },
     "wof:country":"PH",
     "wof:geomhash":"6970abc7d119481246d494070b0b65d4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260375405,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Casabahan",
     "wof:parent_id":1108699197,
     "wof:placetype":"locality",

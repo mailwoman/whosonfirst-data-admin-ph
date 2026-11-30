@@ -28,6 +28,12 @@
     "lbl:bbox":"120.75244,16.68637,120.79244,16.72637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084626224983: \"49c3cbf5-5e38-48b6-b596-c0787b58acc4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426985
+        "gn:id":7426985,
+        "ovtr:id":"49c3cbf5-5e38-48b6-b596-c0787b58acc4"
     },
     "wof:country":"PH",
     "wof:geomhash":"ebf07c9d2feda0b2744be81b48b74f2d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259755865,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pakpakitan",
     "wof:parent_id":1108697095,
     "wof:placetype":"locality",

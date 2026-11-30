@@ -28,6 +28,12 @@
     "lbl:bbox":"125.0073,10.3418,125.0473,10.3818",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940931858607: \"bbd80362-0d1e-4ab0-955b-06f1836dbdbe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1698560
+        "gn:id":1698560,
+        "ovtr:id":"bbd80362-0d1e-4ab0-955b-06f1836dbdbe"
     },
     "wof:country":"PH",
     "wof:geomhash":"016748dd8cd60dc2f086129ae24a5394",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343251993,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nahawong",
     "wof:parent_id":1108698061,
     "wof:placetype":"locality",

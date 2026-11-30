@@ -16,6 +16,12 @@
     "lbl:bbox":"120.1632,15.9654,120.2032,16.0054",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237259533447: \"4d7e76f3-e58a-49cd-aded-20be1a2eef8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1703738,
         "gp:id":91465034,
+        "ovtr:id":"4d7e76f3-e58a-49cd-aded-20be1a2eef8b",
         "qs_pg:id":134978
     },
     "wof:country":"PH",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":890434261,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Magtaking",
     "wof:parent_id":1108697963,
     "wof:placetype":"locality",

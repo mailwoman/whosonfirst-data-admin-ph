@@ -28,6 +28,12 @@
     "lbl:bbox":"124.8662,10.6183,124.9062,10.6583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932446079006: \"25c72945-3b60-4f17-b320-b7785b01604e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7537008
+        "gn:id":7537008,
+        "ovtr:id":"25c72945-3b60-4f17-b320-b7785b01604e"
     },
     "wof:country":"PH",
     "wof:geomhash":"f7fb44f3a316032c389c3f01eeada837",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226734503,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Higulo-an",
     "wof:parent_id":1108696975,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"124.92333,11.03583,124.96333,11.07583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201805686355: \"a59969c9-8e79-41c0-9826-aea1395e6c03\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709285
+        "gn:id":1709285,
+        "ovtr:id":"a59969c9-8e79-41c0-9826-aea1395e6c03"
     },
     "wof:country":"PH",
     "wof:geomhash":"9435abde9f35186b1610f8d5d920a14f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193134039,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapahuan",
     "wof:parent_id":1108699591,
     "wof:placetype":"locality",

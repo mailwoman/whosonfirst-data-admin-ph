@@ -27,6 +27,13 @@
     "lbl:bbox":"121.03,14.38778,121.07,14.42778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1725851: \"Bayanan\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1725851"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -71,7 +78,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1725854,
+        "gn:id":1725851,
         "gp:id":1163152,
         "qs_pg:id":88304
     },
@@ -99,7 +106,7 @@
         }
     ],
     "wof:id":421193405,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bayanan",
     "wof:parent_id":1159397243,
     "wof:placetype":"locality",

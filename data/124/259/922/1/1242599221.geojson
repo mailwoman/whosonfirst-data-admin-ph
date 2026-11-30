@@ -28,6 +28,12 @@
     "lbl:bbox":"123.13,11.43,123.17,11.47",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8021455908412: \"542ed413-55d2-469d-b156-0c178e33d3f0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1723825
+        "gn:id":1723825,
+        "ovtr:id":"542ed413-55d2-469d-b156-0c178e33d3f0"
     },
     "wof:country":"PH",
     "wof:geomhash":"2a4e802d1b8450cfe63ea3b1b00fe994",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242599221,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Botogon",
     "wof:parent_id":1108697585,
     "wof:placetype":"locality",

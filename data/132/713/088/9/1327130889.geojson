@@ -28,6 +28,12 @@
     "lbl:bbox":"123.279,9.4767,123.319,9.5167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724650215433: \"21d52794-a725-42f6-98c7-09532a0e0894\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1716086
+        "gn:id":1716086,
+        "ovtr:id":"21d52794-a725-42f6-98c7-09532a0e0894"
     },
     "wof:country":"PH",
     "wof:geomhash":"2b26f7157c7426b369b78a1e6d6adbdb",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327130889,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dalamikan",
     "wof:parent_id":1108699409,
     "wof:placetype":"locality",

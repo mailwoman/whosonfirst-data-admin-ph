@@ -28,6 +28,12 @@
     "lbl:bbox":"125.9728,7.5576,126.0128,7.5976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789652897087: \"d09eb2aa-7143-479d-9ec9-16491f33095e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8015607
+        "gn:id":8015607,
+        "ovtr:id":"d09eb2aa-7143-479d-9ec9-16491f33095e"
     },
     "wof:country":"PH",
     "wof:geomhash":"fdcf3488bdda94127c5b5b8c591f03e7",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276321597,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabidianan",
     "wof:parent_id":1108698533,
     "wof:placetype":"locality",

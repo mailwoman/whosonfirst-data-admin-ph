@@ -29,6 +29,12 @@
     "lbl:bbox":"123.7431,10.24158,123.7831,10.28158",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8770390437752: \"e8496765-3309-4d20-8cb3-bccf772dcafc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712890
+        "gn:id":1712890,
+        "ovtr:id":"e8496765-3309-4d20-8cb3-bccf772dcafc"
     },
     "wof:country":"PH",
     "wof:geomhash":"30ccb883a88ebb539fbfa73d6c87d21d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343952391,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gindaruhan",
     "wof:parent_id":1108698537,
     "wof:placetype":"locality",

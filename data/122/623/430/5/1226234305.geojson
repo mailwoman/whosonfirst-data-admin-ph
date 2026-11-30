@@ -28,6 +28,12 @@
     "lbl:bbox":"122.43,10.69667,122.47,10.73667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838011395669: \"2fde11bc-8119-4ffc-a452-f96da1af3f7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1720663
+        "gn:id":1720663,
+        "ovtr:id":"2fde11bc-8119-4ffc-a452-f96da1af3f7a"
     },
     "wof:country":"PH",
     "wof:geomhash":"8afc05f43baf05cd23f42329782275eb",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226234305,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calamisan",
     "wof:parent_id":1108698711,
     "wof:placetype":"locality",

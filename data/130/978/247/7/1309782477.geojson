@@ -28,6 +28,12 @@
     "lbl:bbox":"124.50472,7.11306,124.54472,7.15306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8812164302916: \"f19d3de6-9135-433d-91e8-5d810c90f734\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1978467
+        "gn:id":1978467,
+        "ovtr:id":"f19d3de6-9135-433d-91e8-5d810c90f734"
     },
     "wof:country":"PH",
     "wof:geomhash":"c177cb2c238b0bc21b32a9393948e167",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309782477,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangaban",
     "wof:parent_id":1108698475,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.0306,9.7901,124.0706,9.8301",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410487552148: \"5da87493-e7de-43f7-ace2-2366fb3a406e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7443369
+        "gn:id":7443369,
+        "ovtr:id":"5da87493-e7de-43f7-ace2-2366fb3a406e"
     },
     "wof:country":"PH",
     "wof:geomhash":"ca3784d6f6da00ac55d01f7b9e71ce04",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276249065,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jagbuaya",
     "wof:parent_id":1108697333,
     "wof:placetype":"locality",

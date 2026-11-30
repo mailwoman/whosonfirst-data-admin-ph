@@ -29,6 +29,12 @@
     "lbl:bbox":"124.98361,7.87639,125.02361,7.91639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654533924475: \"ae7eb08c-a065-48c8-8311-c77067dc2ab1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712315
+        "gn:id":1712315,
+        "ovtr:id":"ae7eb08c-a065-48c8-8311-c77067dc2ab1"
     },
     "wof:country":"PH",
     "wof:geomhash":"0988959358c8c53598e5f79e322aa947",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1243165723,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guinoyoran",
     "wof:parent_id":1108699841,
     "wof:placetype":"locality",

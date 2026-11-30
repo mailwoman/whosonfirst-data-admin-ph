@@ -28,6 +28,12 @@
     "lbl:bbox":"124.8623,11.5388,124.9023,11.5788",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311943655375: \"9cae0e06-a6c8-45a6-9905-76fa1c1bb5af\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728043
+        "gn:id":1728043,
+        "ovtr:id":"9cae0e06-a6c8-45a6-9905-76fa1c1bb5af"
     },
     "wof:country":"PH",
     "wof:geomhash":"5e1da499109a6f68cdd4981e8fd1ba50",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1277161989,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baliriaan",
     "wof:parent_id":1108699869,
     "wof:placetype":"locality",

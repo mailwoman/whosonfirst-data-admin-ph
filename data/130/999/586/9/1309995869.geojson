@@ -28,6 +28,12 @@
     "lbl:bbox":"125.148,10.3997,125.188,10.4397",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8199965370417: \"532a73d0-f44d-4edb-8772-5377bcfdf520\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1700305
+        "gn:id":1700305,
+        "ovtr:id":"532a73d0-f44d-4edb-8772-5377bcfdf520"
     },
     "wof:country":"PH",
     "wof:geomhash":"c3155b2810917ec62783df4744425ae8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309995869,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matinao",
     "wof:parent_id":1108697729,
     "wof:placetype":"locality",

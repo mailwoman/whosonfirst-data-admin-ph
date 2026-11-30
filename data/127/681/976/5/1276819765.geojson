@@ -28,6 +28,12 @@
     "lbl:bbox":"122.2282,13.7918,122.2682,13.8318",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393629890940: \"4036fd9e-c088-43cc-9bd8-2aa0e08402bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1679877
+        "gn:id":1679877,
+        "ovtr:id":"4036fd9e-c088-43cc-9bd8-2aa0e08402bd"
     },
     "wof:country":"PH",
     "wof:geomhash":"0dc1bececbd6b0e5b281c4b086905dc0",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276819765,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villa Nacaob",
     "wof:parent_id":1108698121,
     "wof:placetype":"locality",

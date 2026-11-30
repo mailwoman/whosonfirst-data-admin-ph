@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0393,10.54746,123.0793,10.58746",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267297105726: \"a2f0fe11-39cf-4be4-b006-3e3e47225b94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711230
+        "gn:id":1711230,
+        "ovtr:id":"a2f0fe11-39cf-4be4-b006-3e3e47225b94"
     },
     "wof:country":"PH",
     "wof:geomhash":"a4dbd8c051fe1d681f9b345bacbfcc4b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293128681,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iglauan",
     "wof:parent_id":1108699649,
     "wof:placetype":"locality",

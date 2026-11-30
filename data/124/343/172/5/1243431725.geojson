@@ -28,6 +28,12 @@
     "lbl:bbox":"125.9306,7.4783,125.9706,7.5183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834655160329: \"bb5a29ec-9f62-4b6c-9cfa-2a7dd665b2f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1697452
+        "gn:id":1697452,
+        "ovtr:id":"bb5a29ec-9f62-4b6c-9cfa-2a7dd665b2f3"
     },
     "wof:country":"PH",
     "wof:geomhash":"4f0dd15c458688eae58bb371553620ac",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243431725,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nuevo Ilocos",
     "wof:parent_id":1108698443,
     "wof:placetype":"locality",

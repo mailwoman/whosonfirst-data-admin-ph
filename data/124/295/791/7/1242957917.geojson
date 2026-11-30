@@ -28,6 +28,12 @@
     "lbl:bbox":"124.7035,11.9972,124.7435,12.0372",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534722310536: \"1f3dc17e-219c-491a-a399-54b6deec9322\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710663
+        "gn:id":1710663,
+        "ovtr:id":"1f3dc17e-219c-491a-a399-54b6deec9322"
     },
     "wof:country":"PH",
     "wof:geomhash":"bee13c21cd65a89ed68c2ea9d3668abb",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1242957917,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ineragygo",
     "wof:parent_id":1108699379,
     "wof:placetype":"locality",

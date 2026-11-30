@@ -28,6 +28,12 @@
     "lbl:bbox":"120.72411,15.29983,120.76411,15.33983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495726804213: \"081faaaa-3c31-49e2-a24c-b4a8a513daea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -95,7 +101,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7608779
+        "gn:id":7608779,
+        "ovtr:id":"081faaaa-3c31-49e2-a24c-b4a8a513daea"
     },
     "wof:country":"PH",
     "wof:geomhash":"307a8acb6add883192c004fe4965e93b",
@@ -110,7 +117,7 @@
         }
     ],
     "wof:id":1193016809,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Castillo",
     "wof:parent_id":1108697379,
     "wof:placetype":"locality",

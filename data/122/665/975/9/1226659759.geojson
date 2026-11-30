@@ -28,6 +28,12 @@
     "lbl:bbox":"120.46697,17.05153,120.50697,17.09153",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8887423694473: \"c07bbd97-06f1-4d23-9b52-97fa12e91b6c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1692230
+        "gn:id":1692230,
+        "ovtr:id":"c07bbd97-06f1-4d23-9b52-97fa12e91b6c"
     },
     "wof:country":"PH",
     "wof:geomhash":"0cb65dbc28d27fdca35a3359fb4fe595",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226659759,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ken Fermin",
     "wof:parent_id":1108699347,
     "wof:placetype":"locality",

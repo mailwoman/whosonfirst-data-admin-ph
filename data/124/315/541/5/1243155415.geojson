@@ -28,6 +28,12 @@
     "lbl:bbox":"120.61891,5.21453,120.65891,5.25453",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837439756539: \"20041927-0db2-47ce-961c-dec2bcbfa004\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1724897
+        "gn:id":1724897,
+        "ovtr:id":"20041927-0db2-47ce-961c-dec2bcbfa004"
     },
     "wof:country":"PH",
     "wof:geomhash":"ebe0804e5ba1290e2062cf5734f758e2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243155415,
-    "wof:lastmodified":1566682509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bintoulan",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

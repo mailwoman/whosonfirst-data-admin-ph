@@ -28,6 +28,12 @@
     "lbl:bbox":"125.55528,8.98722,125.59528,9.02722",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8207942250285: \"c9959e40-d27c-41d4-86d9-798ae049f807\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1726892
+        "gn:id":1726892,
+        "ovtr:id":"c9959e40-d27c-41d4-86d9-798ae049f807"
     },
     "wof:country":"PH",
     "wof:geomhash":"d811cd69d37b947aa50a2959443be330",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226632289,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baobaowan",
     "wof:parent_id":1108697145,
     "wof:placetype":"locality",

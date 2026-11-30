@@ -28,6 +28,12 @@
     "lbl:bbox":"122.3459,10.74665,122.3859,10.78665",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8935738048895: \"e5f68e30-e570-4d38-ae53-7a81263c1f3d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7412106
+        "gn:id":7412106,
+        "ovtr:id":"e5f68e30-e570-4d38-ae53-7a81263c1f3d"
     },
     "wof:country":"PH",
     "wof:geomhash":"e6f891565c6a8468a25a743c4e593aca",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259475171,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamog-gines",
     "wof:parent_id":1108698049,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"124.34667,13.64667,124.38667,13.68667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276392581157: \"f6de1baf-e10d-4dd6-9e60-25e412698aee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718526
+        "gn:id":1718526,
+        "ovtr:id":"f6de1baf-e10d-4dd6-9e60-25e412698aee"
     },
     "wof:country":"PH",
     "wof:geomhash":"be0df108f98188ce62a3f7be5d3f6c63",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226752215,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caragomihan",
     "wof:parent_id":1108696897,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.76164,16.49309,120.80164,16.53309",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8517145828640: \"97525d81-37cc-4894-b0e0-3842dfca7b56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427165
+        "gn:id":7427165,
+        "ovtr:id":"97525d81-37cc-4894-b0e0-3842dfca7b56"
     },
     "wof:country":"PH",
     "wof:geomhash":"1a622a65bf903de3442bbd10961925ad",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226212149,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Libo-ong",
     "wof:parent_id":1108697035,
     "wof:placetype":"locality",

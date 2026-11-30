@@ -28,6 +28,12 @@
     "lbl:bbox":"120.8766,17.0971,120.9166,17.1371",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976414941900: \"91e9de5d-1dbd-496d-8f01-8f3781d58222\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7634339
+        "gn:id":7634339,
+        "ovtr:id":"91e9de5d-1dbd-496d-8f01-8f3781d58222"
     },
     "wof:country":"PH",
     "wof:geomhash":"e5bf51b457e93238bcb5381c391a898e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1344239687,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Banga-an",
     "wof:parent_id":1108699069,
     "wof:placetype":"locality",

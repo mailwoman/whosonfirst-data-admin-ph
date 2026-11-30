@@ -28,6 +28,12 @@
     "lbl:bbox":"121.6105,14.035,121.6505,14.075",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905854758140: \"f39219a3-5b0f-49bf-a65a-0fd1e010cf7e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1717877
+        "gn:id":1717877,
+        "ovtr:id":"f39219a3-5b0f-49bf-a65a-0fd1e010cf7e"
     },
     "wof:country":"PH",
     "wof:geomhash":"cd6a7aecb88bdaf53315e161c20bc0cb",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1309956989,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silangan Katigan",
     "wof:parent_id":1108699703,
     "wof:placetype":"locality",

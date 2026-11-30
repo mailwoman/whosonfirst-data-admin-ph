@@ -28,6 +28,12 @@
     "lbl:bbox":"123.155,11.43917,123.195,11.47917",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683649703256: \"45d5b26e-fb09-4362-b6a6-83aa3f2b7455\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":1705320,
+        "ovtr:id":"45d5b26e-fb09-4362-b6a6-83aa3f2b7455",
         "wk:page":"Loguingot"
     },
     "wof:country":"PH",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260001153,
-    "wof:lastmodified":1566680990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loguingut",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

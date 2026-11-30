@@ -28,6 +28,12 @@
     "lbl:bbox":"124.8852,11.473,124.9252,11.513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577302375740: \"2f780d03-994d-430b-b5b0-40b1c192050b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718955
+        "gn:id":1718955,
+        "ovtr:id":"2f780d03-994d-430b-b5b0-40b1c192050b"
     },
     "wof:country":"PH",
     "wof:geomhash":"ef6a587ca6d8568a8a4674bf54ee9250",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344047285,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cancadong",
     "wof:parent_id":1108699395,
     "wof:placetype":"locality",

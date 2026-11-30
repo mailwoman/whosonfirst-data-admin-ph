@@ -15,6 +15,56 @@
     "lbl:longitude":121.053688,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u09ae\u09c7\u099f\u09cd\u09b0\u09cb \u09ae\u09be\u09a8\u09bf\u09b2\u09be language=ben privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:ben_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u092e\u0947\u091f\u094d\u0930\u094b \u092e\u0928\u093f\u0932\u093e language=hin privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:hin_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u9996\u90fd\u570f language=jpn privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:jpn_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\uba54\ud2b8\ub85c\ub9c8\ub2d0\ub77c language=kor privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:kor_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u041c\u0435\u0442\u0440\u043e \u041c\u0430\u043d\u0438\u043b\u0430 language=mkd privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:mkd_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u041c\u0435\u0442\u0440\u043e \u041c\u0430\u043d\u0438\u043b\u0430 language=srp privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:srp_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u0e40\u0e21\u0e42\u0e17\u0e23\u0e21\u0e30\u0e19\u0e34\u0e25\u0e32 language=tha privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:tha_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u99ac\u5c3c\u62c9\u5927\u90fd\u6703 language=zho privateuse=variant: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u56fd\u5bb6\u9996\u90fd\u533a language=zho privateuse=variant: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:zho_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u0421\u0442\u0430\u043b\u0456\u0447\u043d\u044b \u0420\u044d\u0433\u0456\u0451\u043d language=bel privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:bel_x_preferred"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=\u06a9\u0644\u0627\u0646\u0634\u0647\u0631 \u0645\u0627\u0646\u06cc\u0644 language=fas privateuse=variant: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:fas_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1159397245 name=Kok-ka Si\u00fa-to\u0358 To\u0101-khu language=nan privateuse=preferred: \"These rows are 'Metro Manila' or 'National Capital Region' in various languages, the name of the containing region rather than of Caloocan.\"",
+            "property":"name:nan_x_preferred"
+        }
+    ],
     "meso:name_local":"Caloocan",
     "mps:latitude":14.74593,
     "mps:longitude":121.055811,
@@ -33,12 +83,6 @@
     ],
     "name:bcl_x_preferred":[
         "Caloocan"
-    ],
-    "name:bel_x_preferred":[
-        "\u0421\u0442\u0430\u043b\u0456\u0447\u043d\u044b \u0420\u044d\u0433\u0456\u0451\u043d"
-    ],
-    "name:ben_x_preferred":[
-        "\u09ae\u09c7\u099f\u09cd\u09b0\u09cb \u09ae\u09be\u09a8\u09bf\u09b2\u09be"
     ],
     "name:cbk_zam_x_preferred":[
         "Caloocan"
@@ -71,7 +115,6 @@
         "\u06a9\u0644\u0648\u06a9\u0644\u0646"
     ],
     "name:fas_x_variant":[
-        "\u06a9\u0644\u0627\u0646\u0634\u0647\u0631 \u0645\u0627\u0646\u06cc\u0644",
         "\u06a9\u0627\u0644\u0648\u06a9\u0627\u0646"
     ],
     "name:fin_x_preferred":[
@@ -82,9 +125,6 @@
     ],
     "name:heb_x_preferred":[
         "\u05e7\u05dc\u05d5\u05d0\u05d5\u05e7\u05df"
-    ],
-    "name:hin_x_preferred":[
-        "\u092e\u0947\u091f\u094d\u0930\u094b \u092e\u0928\u093f\u0932\u093e"
     ],
     "name:hrv_x_preferred":[
         "Caloocan"
@@ -102,27 +142,19 @@
         "Caloocan"
     ],
     "name:jpn_x_preferred":[
-        "\u9996\u90fd\u570f",
         "\u30ab\u30ed\u30fc\u30ab\u30f3"
     ],
     "name:kor_x_preferred":[
-        "\uba54\ud2b8\ub85c\ub9c8\ub2d0\ub77c",
         "\uce7c\ub85c\uc624\uce78"
     ],
     "name:lit_x_preferred":[
         "Kalukanas"
-    ],
-    "name:mkd_x_preferred":[
-        "\u041c\u0435\u0442\u0440\u043e \u041c\u0430\u043d\u0438\u043b\u0430"
     ],
     "name:mon_x_preferred":[
         "\u041a\u0430\u043b\u043e\u043e\u043a\u0430\u043d"
     ],
     "name:msa_x_preferred":[
         "Caloocan"
-    ],
-    "name:nan_x_preferred":[
-        "Kok-ka Si\u00fa-to\u0358 To\u0101-khu"
     ],
     "name:nld_x_preferred":[
         "Caloocan"
@@ -163,9 +195,6 @@
     "name:spa_x_preferred":[
         "Caloocan"
     ],
-    "name:srp_x_preferred":[
-        "\u041c\u0435\u0442\u0440\u043e \u041c\u0430\u043d\u0438\u043b\u0430"
-    ],
     "name:swe_x_preferred":[
         "Kalookan City"
     ],
@@ -180,9 +209,6 @@
     ],
     "name:tgl_x_variant":[
         "Kalookan"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e21\u0e42\u0e17\u0e23\u0e21\u0e30\u0e19\u0e34\u0e25\u0e32"
     ],
     "name:tha_x_variant":[
         "\u0e04\u0e32\u0e42\u0e25\u0e42\u0e2d\u0e04\u0e31\u0e19"
@@ -213,10 +239,6 @@
     ],
     "name:zho_x_preferred":[
         "\u52a0\u6d1b\u574e\u5e02"
-    ],
-    "name:zho_x_variant":[
-        "\u56fd\u5bb6\u9996\u90fd\u533a",
-        "\u99ac\u5c3c\u62c9\u5927\u90fd\u6703"
     ],
     "ne:abbrev":"",
     "ne:adm0_a3":"PHL",
@@ -336,7 +358,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Caloocan",
     "wof:parent_id":1159397243,
     "wof:placetype":"locality",

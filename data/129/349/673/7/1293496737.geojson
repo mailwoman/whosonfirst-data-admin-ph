@@ -28,6 +28,12 @@
     "lbl:bbox":"120.31295,15.77206,120.35295,15.81206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150062845544: \"d4fd9452-066a-4908-9559-9f3174222229\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1714381
+        "gn:id":1714381,
+        "ovtr:id":"d4fd9452-066a-4908-9559-9f3174222229"
     },
     "wof:country":"PH",
     "wof:geomhash":"e36bab47ab20f29bcb3ebbf5110d2b44",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293496737,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorongan Sawat",
     "wof:parent_id":1108699825,
     "wof:placetype":"locality",

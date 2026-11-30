@@ -28,6 +28,12 @@
     "lbl:bbox":"121.42203,13.97681,121.46203,14.01681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8870500182097: \"4c587c74-e1a1-4fd2-a58c-1f336dced335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8336151
+        "gn:id":8336151,
+        "ovtr:id":"4c587c74-e1a1-4fd2-a58c-1f336dced335"
     },
     "wof:country":"PH",
     "wof:geomhash":"b1ec7d1a24dbc1f93c046d2311c98dad",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1276175363,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masalukot Quatro",
     "wof:parent_id":1108697245,
     "wof:placetype":"locality",

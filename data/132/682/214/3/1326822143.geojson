@@ -28,6 +28,12 @@
     "lbl:bbox":"123.2117,11.4728,123.2517,11.5128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8526965827617: \"97738556-1ae6-4e67-becf-e4c5bfc92299\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7430728
+        "gn:id":7430728,
+        "ovtr:id":"97738556-1ae6-4e67-becf-e4c5bfc92299"
     },
     "wof:country":"PH",
     "wof:geomhash":"1ea70e9239ae6eec86df00d8966bd0dd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326822143,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Baranglalan",
     "wof:parent_id":1108698623,
     "wof:placetype":"locality",

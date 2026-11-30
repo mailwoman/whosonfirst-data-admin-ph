@@ -28,6 +28,12 @@
     "lbl:bbox":"124.9079,11.4838,124.9479,11.5238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987044156349: \"09c72618-516f-4b81-bde1-33f1621e2f5a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1724918
+        "gn:id":1724918,
+        "ovtr:id":"09c72618-516f-4b81-bde1-33f1621e2f5a"
     },
     "wof:country":"PH",
     "wof:geomhash":"93754d49cf9c83bd999d8f6d387c3c12",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1344042173,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Binoongan",
     "wof:parent_id":1108699869,
     "wof:placetype":"locality",

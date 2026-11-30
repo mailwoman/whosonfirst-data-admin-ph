@@ -28,6 +28,12 @@
     "lbl:bbox":"121.04598,18.1254,121.08598,18.1654",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8592848565492: \"1433b868-45c6-4f9b-b793-4141245bc1b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1709885
+        "gn:id":1709885,
+        "ovtr:id":"1433b868-45c6-4f9b-b793-4141245bc1b4"
     },
     "wof:country":"PH",
     "wof:geomhash":"cd89f1e2d849a81dded237b7ef0461a6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243144759,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabugaoan",
     "wof:parent_id":1108697201,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"122.5921,10.9767,122.6321,11.0167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015679600089: \"b6e9d36f-0a47-4afb-a633-a7c8825f0dc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1683503
+        "gn:id":1683503,
+        "ovtr:id":"b6e9d36f-0a47-4afb-a633-a7c8825f0dc8"
     },
     "wof:country":"PH",
     "wof:geomhash":"58cdd10c7f1c4ba2ac645f8989d3990c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327455507,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambunac",
     "wof:parent_id":1108697501,
     "wof:placetype":"locality",

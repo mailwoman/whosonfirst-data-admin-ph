@@ -28,6 +28,12 @@
     "lbl:bbox":"120.13803,14.92938,120.17803,14.96938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808781735102: \"d1b0c402-5296-4a15-a759-6de30debd010\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1706134
+        "gn:id":1706134,
+        "ovtr:id":"d1b0c402-5296-4a15-a759-6de30debd010"
     },
     "wof:country":"PH",
     "wof:geomhash":"32654083fcaca52e5849c8305800c5a8",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327232893,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Linsungan",
     "wof:parent_id":1108699253,
     "wof:placetype":"locality",

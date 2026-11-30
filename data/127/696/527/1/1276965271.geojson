@@ -29,6 +29,12 @@
     "lbl:bbox":"125.81972,9.51806,125.85972,9.55806",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8484434004898: \"7b882370-68c3-4bd5-ae20-e712c677ffa4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710239
+        "gn:id":1710239,
+        "ovtr:id":"7b882370-68c3-4bd5-ae20-e712c677ffa4"
     },
     "wof:country":"PH",
     "wof:geomhash":"22002ce60ce4db284a1a0365925ab7fa",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1276965271,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hayangabon",
     "wof:parent_id":1108697365,
     "wof:placetype":"locality",

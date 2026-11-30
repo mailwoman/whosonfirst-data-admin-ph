@@ -28,6 +28,12 @@
     "lbl:bbox":"124.3397,9.8203,124.3797,9.8603",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910130814967: \"a5b1b3b3-186f-4468-b675-efb9dd099a8c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1718012
+        "gn:id":1718012,
+        "ovtr:id":"a5b1b3b3-186f-4468-b675-efb9dd099a8c"
     },
     "wof:country":"PH",
     "wof:geomhash":"9bdb6ee905f044dfd3ed48eb34f84755",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1309708999,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Catagda-an",
     "wof:parent_id":1108698879,
     "wof:placetype":"locality",

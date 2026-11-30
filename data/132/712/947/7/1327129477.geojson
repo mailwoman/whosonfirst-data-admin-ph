@@ -28,6 +28,12 @@
     "lbl:bbox":"124.2881,11.9259,124.3281,11.9659",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8661800725314: \"ce890425-1909-4b8e-9806-9207d40af30a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712440
+        "gn:id":1712440,
+        "ovtr:id":"ce890425-1909-4b8e-9806-9207d40af30a"
     },
     "wof:country":"PH",
     "wof:geomhash":"c212f21cda261c6b1fc27c2e6934f7a4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1327129477,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guin-ansan",
     "wof:parent_id":1108696645,
     "wof:placetype":"locality",

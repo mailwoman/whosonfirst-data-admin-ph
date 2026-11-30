@@ -28,6 +28,12 @@
     "lbl:bbox":"124.18231,12.03475,124.22231,12.07475",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673983603096: \"80a2c34f-2bb9-4136-bc07-80c341710b1b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1700473
+        "gn:id":1700473,
+        "ovtr:id":"80a2c34f-2bb9-4136-bc07-80c341710b1b"
     },
     "wof:country":"PH",
     "wof:geomhash":"6b85863e627ae7014d161178953bf7e0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209906141,
-    "wof:lastmodified":1566680531,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matobato",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

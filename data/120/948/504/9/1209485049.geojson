@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6599,17.5796,120.6999,17.6196",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423563949358: \"11414744-5326-48d9-8d85-ec5f4d61366b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427986
+        "gn:id":7427986,
+        "ovtr:id":"11414744-5326-48d9-8d85-ec5f4d61366b"
     },
     "wof:country":"PH",
     "wof:geomhash":"cf2839a181028c47ed6f7fac963f2854",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209485049,
-    "wof:lastmodified":1566680551,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ananaao",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

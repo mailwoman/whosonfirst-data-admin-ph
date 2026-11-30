@@ -28,6 +28,12 @@
     "lbl:bbox":"122.9746,10.6927,123.0146,10.7327",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503684240146: \"1fe5455a-56b8-41d6-8774-30fcd9beb01c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1700553
+        "gn:id":1700553,
+        "ovtr:id":"1fe5455a-56b8-41d6-8774-30fcd9beb01c"
     },
     "wof:country":"PH",
     "wof:geomhash":"adf37f5aa448a555b10a579c8eefdf9c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226674079,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Matabang",
     "wof:parent_id":1108699649,
     "wof:placetype":"locality",

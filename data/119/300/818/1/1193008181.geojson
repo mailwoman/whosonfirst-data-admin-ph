@@ -29,6 +29,12 @@
     "lbl:bbox":"124.86139,10.99194,124.90139,11.03194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8609156879954: \"20a8dad7-84b5-4488-ba5b-00250b27b14d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1721212
+        "gn:id":1721212,
+        "ovtr:id":"20a8dad7-84b5-4488-ba5b-00250b27b14d"
     },
     "wof:country":"PH",
     "wof:geomhash":"153549f4579ef428f3eceb1837ea28dd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193008181,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadajunan",
     "wof:parent_id":1108697119,
     "wof:placetype":"locality",

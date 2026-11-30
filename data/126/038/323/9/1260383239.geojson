@@ -28,6 +28,12 @@
     "lbl:bbox":"122.21333,10.73,122.25333,10.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8597193081334: \"97a999f6-dd5c-4291-9ea1-2a1602deafc8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1693535
+        "gn:id":1693535,
+        "ovtr:id":"97a999f6-dd5c-4291-9ea1-2a1602deafc8"
     },
     "wof:country":"PH",
     "wof:geomhash":"fed93c5ebb9e4e245eeba8739c7fea46",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260383239,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinaopauan",
     "wof:parent_id":1108697743,
     "wof:placetype":"locality",

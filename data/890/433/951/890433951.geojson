@@ -16,6 +16,13 @@
     "lbl:bbox":"120.21433,14.85999,120.25433,14.89999",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1685577: \"Subic\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/1685577"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":8.0,
@@ -244,7 +251,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1685578,
+        "gn:id":1685577,
         "gp:id":1167412,
         "qs_pg:id":134165,
         "wd:id":"Q56663",
@@ -270,7 +277,7 @@
         }
     ],
     "wof:id":890433951,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Subic",
     "wof:parent_id":1108699545,
     "wof:placetype":"locality",

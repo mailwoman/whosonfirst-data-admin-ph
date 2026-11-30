@@ -29,6 +29,12 @@
     "lbl:bbox":"124.66333,11.23,124.70333,11.27",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151353077477: \"9c19b594-1434-4d2b-bd91-a86e9ea749b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1711747
+        "gn:id":1711747,
+        "ovtr:id":"9c19b594-1434-4d2b-bd91-a86e9ea749b5"
     },
     "wof:country":"PH",
     "wof:geomhash":"16333938568d1d674a40a9c066083802",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209499825,
-    "wof:lastmodified":1566680611,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hiloctogan",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

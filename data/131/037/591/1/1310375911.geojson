@@ -28,6 +28,12 @@
     "lbl:bbox":"120.87427,5.48541,120.91427,5.52541",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644485175039: \"2e591394-31c1-45b9-a7d9-a992b6600ae5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1686445
+        "gn:id":1686445,
+        "ovtr:id":"2e591394-31c1-45b9-a7d9-a992b6600ae5"
     },
     "wof:country":"PH",
     "wof:geomhash":"dfdb6906237db2225e7a89a663be1ac0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1310375911,
-    "wof:lastmodified":1566681393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Silumpac",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

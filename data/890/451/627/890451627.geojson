@@ -16,6 +16,12 @@
     "lbl:bbox":"125.75583,6.90306,125.79583,6.94306",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8151408291982: \"8cfd963d-5804-445b-8930-50556eb16957\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":11.0,
@@ -66,6 +72,7 @@
     "wof:concordances":{
         "gn:id":1959094,
         "gp:id":1199620,
+        "ovtr:id":"8cfd963d-5804-445b-8930-50556eb16957",
         "qs_pg:id":137340,
         "wk:page":"San Remigio"
     },
@@ -83,7 +90,7 @@
         }
     ],
     "wof:id":890451627,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Remigio",
     "wof:parent_id":1108697901,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.549,18.2376,120.589,18.2776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8471631142285: \"697acd1a-566d-44d6-ac0d-986983539193\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8335596
+        "gn:id":8335596,
+        "ovtr:id":"697acd1a-566d-44d6-ac0d-986983539193"
     },
     "wof:country":"PH",
     "wof:geomhash":"88221846e9bb375602c68577ad8d3a99",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310614751,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Coaoacan",
     "wof:parent_id":890442475,
     "wof:placetype":"locality",

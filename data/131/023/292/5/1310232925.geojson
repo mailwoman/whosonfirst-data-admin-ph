@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0975,9.5581,123.1375,9.5981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764328239471: \"b6d0bc88-9de5-4665-9af8-27a001b5386c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8335532
+        "gn:id":8335532,
+        "ovtr:id":"b6d0bc88-9de5-4665-9af8-27a001b5386c"
     },
     "wof:country":"PH",
     "wof:geomhash":"647949916d923bd55944274e44a89936",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310232925,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kambuilao",
     "wof:parent_id":890451429,
     "wof:placetype":"locality",

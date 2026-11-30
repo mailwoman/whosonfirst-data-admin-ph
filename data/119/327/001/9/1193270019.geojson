@@ -28,6 +28,12 @@
     "lbl:bbox":"122.45191,11.4772,122.49191,11.5172",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477376430782: \"27c3dac9-7a73-4656-bd1e-ecb20e50b39f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8534245
+        "gn:id":8534245,
+        "ovtr:id":"27c3dac9-7a73-4656-bd1e-ecb20e50b39f"
     },
     "wof:country":"PH",
     "wof:geomhash":"9eaf5a44b2dd5322682815923384410a",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193270019,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quinasay-ao",
     "wof:parent_id":1108696655,
     "wof:placetype":"locality",

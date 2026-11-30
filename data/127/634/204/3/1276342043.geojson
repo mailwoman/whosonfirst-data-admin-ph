@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6062,15.1556,120.6462,15.1956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411689863889: \"624c18b6-2ffe-47b3-a10b-fba898d8c2c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1692497
+        "gn:id":1692497,
+        "ovtr:id":"624c18b6-2ffe-47b3-a10b-fba898d8c2c4"
     },
     "wof:country":"PH",
     "wof:geomhash":"5f9335239b784a556dfc580aa8a76a49",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276342043,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pulungcacutud",
     "wof:parent_id":1108696677,
     "wof:placetype":"locality",

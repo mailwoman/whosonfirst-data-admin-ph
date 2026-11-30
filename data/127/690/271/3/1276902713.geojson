@@ -28,6 +28,12 @@
     "lbl:bbox":"122.0056,12.2173,122.0456,12.2573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062728554853: \"7ce22b5f-29b2-4c57-bee8-4770e31960cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1712356
+        "gn:id":1712356,
+        "ovtr:id":"7ce22b5f-29b2-4c57-bee8-4770e31960cd"
     },
     "wof:country":"PH",
     "wof:geomhash":"536a97c885833194423dc0ac1085cffa",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1276902713,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guinhayaan",
     "wof:parent_id":1108698115,
     "wof:placetype":"locality",

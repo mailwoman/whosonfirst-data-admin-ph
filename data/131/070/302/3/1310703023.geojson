@@ -28,6 +28,12 @@
     "lbl:bbox":"121.2982,15.4412,121.3382,15.4812",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823727954627: \"b52dabca-6829-40e7-b84c-a5e54de6771f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7620607
+        "gn:id":7620607,
+        "ovtr:id":"b52dabca-6829-40e7-b84c-a5e54de6771f"
     },
     "wof:country":"PH",
     "wof:geomhash":"7835bdb4f9fcfb18887569d20081fd79",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310703023,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camatchile",
     "wof:parent_id":1108697597,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.8225,13.4615,120.8625,13.5015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8279051189189: \"5f913a24-04f6-42df-8c2d-75a851177bc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1721742
+        "gn:id":1721742,
+        "ovtr:id":"5f913a24-04f6-42df-8c2d-75a851177bc0"
     },
     "wof:country":"PH",
     "wof:geomhash":"771ca6ddec3f2caa06ae38dae3da04e2",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276797859,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cabasiogan",
     "wof:parent_id":1108696551,
     "wof:placetype":"locality",

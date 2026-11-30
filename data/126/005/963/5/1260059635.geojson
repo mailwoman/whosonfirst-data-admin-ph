@@ -28,6 +28,12 @@
     "lbl:bbox":"124.7875,6.41528,124.8275,6.45528",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916640288459: \"030b8df5-6677-428e-b638-680ae9fcb096\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1713916
+        "gn:id":1713916,
+        "ovtr:id":"030b8df5-6677-428e-b638-680ae9fcb096"
     },
     "wof:country":"PH",
     "wof:geomhash":"650bd63586b9a068020fe587b24c8c89",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260059635,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Nonak",
     "wof:parent_id":1108699571,
     "wof:placetype":"locality",

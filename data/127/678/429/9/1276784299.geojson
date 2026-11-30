@@ -28,6 +28,12 @@
     "lbl:bbox":"124.97222,8.89028,125.01222,8.93028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8213315892394: \"5a17be8e-f19f-4416-aa2e-2138e9481a91\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702100
+        "gn:id":1702100,
+        "ovtr:id":"5a17be8e-f19f-4416-aa2e-2138e9481a91"
     },
     "wof:country":"PH",
     "wof:geomhash":"1d2f06d020a3d5bdd139b35b0d84d0dc",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276784299,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mananum Bago",
     "wof:parent_id":1108698457,
     "wof:placetype":"locality",

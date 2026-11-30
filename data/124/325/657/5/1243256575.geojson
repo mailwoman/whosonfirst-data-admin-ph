@@ -28,6 +28,12 @@
     "lbl:bbox":"122.63,13.91333,122.67,13.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185587490384: \"0f8467d1-8ff6-46a6-bc2e-b59f76f648c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1680805
+        "gn:id":1680805,
+        "ovtr:id":"0f8467d1-8ff6-46a6-bc2e-b59f76f648c4"
     },
     "wof:country":"PH",
     "wof:geomhash":"b8a6903bc6b6252cc304ea593b83a5aa",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243256575,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tumagoktok",
     "wof:parent_id":1108697469,
     "wof:placetype":"locality",

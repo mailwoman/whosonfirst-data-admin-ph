@@ -16,6 +16,12 @@
     "lbl:bbox":"123.3144,9.614,123.3544,9.654",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064434277665: \"14360606-2b06-4931-8eef-2070e84a9d31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,6 +44,7 @@
     "wof:concordances":{
         "gn:id":1684052,
         "gp:id":1173375,
+        "ovtr:id":"14360606-2b06-4931-8eef-2070e84a9d31",
         "qs_pg:id":86474
     },
     "wof:country":"PH",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890450337,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talangnan",
     "wof:parent_id":1108698287,
     "wof:placetype":"locality",

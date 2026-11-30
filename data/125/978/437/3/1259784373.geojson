@@ -28,6 +28,12 @@
     "lbl:bbox":"120.83532,15.52206,120.87532,15.56206",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8118234535886: \"cca7818c-83a9-4fa0-8995-6831b63a537e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8474255
+        "gn:id":8474255,
+        "ovtr:id":"cca7818c-83a9-4fa0-8995-6831b63a537e"
     },
     "wof:country":"PH",
     "wof:geomhash":"611ff900d29b958f35071f7653e34233",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259784373,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Andres Segundo",
     "wof:parent_id":1108696625,
     "wof:placetype":"locality",

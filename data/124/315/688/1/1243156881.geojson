@@ -28,6 +28,12 @@
     "lbl:bbox":"124.74667,11.26333,124.78667,11.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8014445647010: \"eedefcb5-2acc-4af2-95af-d758888db193\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1719090
+        "gn:id":1719090,
+        "ovtr:id":"eedefcb5-2acc-4af2-95af-d758888db193"
     },
     "wof:country":"PH",
     "wof:geomhash":"b9b88f81d7a1e658930e458673e5b092",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243156881,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Canisak",
     "wof:parent_id":1108696921,
     "wof:placetype":"locality",

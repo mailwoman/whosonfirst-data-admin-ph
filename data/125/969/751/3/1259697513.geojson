@@ -28,6 +28,12 @@
     "lbl:bbox":"120.5684,18.1309,120.6084,18.1709",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617092930443: \"9946fc0f-72d4-45fe-b347-5fc7693ab5c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7426014
+        "gn:id":7426014,
+        "ovtr:id":"9946fc0f-72d4-45fe-b347-5fc7693ab5c4"
     },
     "wof:country":"PH",
     "wof:geomhash":"015ee910896f263c68bf021250b34958",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259697513,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamorong",
     "wof:parent_id":1108699285,
     "wof:placetype":"locality",

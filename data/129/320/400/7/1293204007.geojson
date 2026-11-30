@@ -28,6 +28,12 @@
     "lbl:bbox":"120.43517,17.7156,120.47517,17.7556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8937112163651: \"f0507ce0-74de-41c4-8142-635827aaa36a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710948
+        "gn:id":1710948,
+        "ovtr:id":"f0507ce0-74de-41c4-8142-635827aaa36a"
     },
     "wof:country":"PH",
     "wof:geomhash":"7aa9736ccbbc30059cf17ffb82343cd4",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1293204007,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imayos Norte",
     "wof:parent_id":1108699225,
     "wof:placetype":"locality",

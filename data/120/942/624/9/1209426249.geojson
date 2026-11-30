@@ -28,6 +28,12 @@
     "lbl:bbox":"120.5971,15.5028,120.6371,15.5428",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407132166636: \"d68982ab-44e0-4aed-9987-02ff9254e6b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1728192
+        "gn:id":1728192,
+        "ovtr:id":"d68982ab-44e0-4aed-9987-02ff9254e6b3"
     },
     "wof:country":"PH",
     "wof:geomhash":"b7763edbde188083886e1957b0eee900",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209426249,
-    "wof:lastmodified":1566680758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Balibago Primero",
     "wof:parent_id":85632509,
     "wof:placetype":"locality",

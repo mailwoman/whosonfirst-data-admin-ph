@@ -28,6 +28,12 @@
     "lbl:bbox":"124.76333,8.61333,124.80333,8.65333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8463410023066: \"ca751f6b-4796-43dc-8687-083e414cd84b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1710008
+        "gn:id":1710008,
+        "ovtr:id":"ca751f6b-4796-43dc-8687-083e414cd84b"
     },
     "wof:country":"PH",
     "wof:geomhash":"5a84ce1fd8cb7a512f7a6a48a87af20e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243448003,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kabacungan",
     "wof:parent_id":1108697815,
     "wof:placetype":"locality",

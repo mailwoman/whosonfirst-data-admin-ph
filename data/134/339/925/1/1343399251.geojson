@@ -28,6 +28,12 @@
     "lbl:bbox":"121.82349,13.92236,121.86349,13.96236",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922134848225: \"c12437a1-7c60-4baa-b5dd-7e766261b78c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8313622
+        "gn:id":8313622,
+        "ovtr:id":"c12437a1-7c60-4baa-b5dd-7e766261b78c"
     },
     "wof:country":"PH",
     "wof:geomhash":"f06eefd30b07350369798260556b8c7a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343399251,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Villapaz",
     "wof:parent_id":1108698715,
     "wof:placetype":"locality",

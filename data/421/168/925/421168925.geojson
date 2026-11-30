@@ -9,10 +9,18 @@
     "geom:bbox":"124.64722,8.48222,124.64722,8.48222",
     "geom:latitude":8.48222,
     "geom:longitude":124.64722,
+    "gn:population":741617,
     "iso:country":"PH",
     "lbl:bbox":"124.62722,8.46222,124.66722,8.50222",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 1721080: \"741617\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/1721080"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -314,7 +322,7 @@
     "qs:woe_adm0":23424934,
     "qs:woe_id":1199002,
     "src:geom":"quattroshapes",
-    "src:population":"quattroshapes",
+    "src:population":"geonames",
     "wof:belongsto":[
         102191569,
         85632509,
@@ -344,12 +352,12 @@
         }
     ],
     "wof:id":421168925,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cagayan de Oro",
     "wof:parent_id":1108697181,
     "wof:placetype":"locality",
-    "wof:population":445103,
-    "wof:population_rank":10,
+    "wof:population":741617,
+    "wof:population_rank":11,
     "wof:repo":"whosonfirst-data-admin-ph",
     "wof:superseded_by":[],
     "wof:supersedes":[],

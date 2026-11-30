@@ -29,6 +29,12 @@
     "lbl:bbox":"122.30722,7.39556,122.34722,7.43556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8590816652209: \"861999a3-8b44-4d4b-9c2c-22859f1a5c56\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1682335
+        "gn:id":1682335,
+        "ovtr:id":"861999a3-8b44-4d4b-9c2c-22859f1a5c56"
     },
     "wof:country":"PH",
     "wof:geomhash":"51ad245c05aaae73fe20900fd73a5e8d",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293573237,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tigtapol",
     "wof:parent_id":1108699889,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"121.9831,10.9226,122.0231,10.9626",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8309904220908: \"d479f755-ad0c-404a-bc7d-45263b8e8bc1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1707215
+        "gn:id":1707215,
+        "ovtr:id":"d479f755-ad0c-404a-bc7d-45263b8e8bc1"
     },
     "wof:country":"PH",
     "wof:geomhash":"0de60e873ef19ff1283dd3a142820765",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326927673,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Larioja",
     "wof:parent_id":1108698841,
     "wof:placetype":"locality",

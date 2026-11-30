@@ -28,6 +28,12 @@
     "lbl:bbox":"122.1086,12.5787,122.1486,12.6187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8608537315429: \"9a4fd874-53e2-44bb-bd65-1dd9b784a9d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1714130
+        "gn:id":1714130,
+        "ovtr:id":"9a4fd874-53e2-44bb-bd65-1dd9b784a9d9"
     },
     "wof:country":"PH",
     "wof:geomhash":"da267b245123d150353943ce21572bd6",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243393113,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dumayay",
     "wof:parent_id":1108698655,
     "wof:placetype":"locality",

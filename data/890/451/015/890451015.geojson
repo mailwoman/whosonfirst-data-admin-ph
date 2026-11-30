@@ -16,6 +16,12 @@
     "lbl:bbox":"122.8682,10.0893,122.9082,10.1293",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474785941956: \"3abeaf18-6307-428a-95cc-0b6fbd6c1d2b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -38,6 +44,7 @@
     "wof:concordances":{
         "gn:id":1702359,
         "gp:id":91797722,
+        "ovtr:id":"3abeaf18-6307-428a-95cc-0b6fbd6c1d2b",
         "qs_pg:id":87329
     },
     "wof:country":"PH",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":890451015,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mambagatan",
     "wof:parent_id":1108697713,
     "wof:placetype":"locality",

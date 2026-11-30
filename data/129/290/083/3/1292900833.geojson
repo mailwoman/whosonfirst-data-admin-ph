@@ -28,6 +28,12 @@
     "lbl:bbox":"122.3733,11.06563,122.4133,11.10563",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394479606491: \"d5cb3b72-7b0a-4c06-9fff-6bce30de2c5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7412527
+        "gn:id":7412527,
+        "ovtr:id":"d5cb3b72-7b0a-4c06-9fff-6bce30de2c5c"
     },
     "wof:country":"PH",
     "wof:geomhash":"335e9df01a3080455d26a0483d592e64",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1292900833,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bagong-bong",
     "wof:parent_id":1108697987,
     "wof:placetype":"locality",

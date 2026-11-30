@@ -28,6 +28,12 @@
     "lbl:bbox":"122.73,11.18,122.77,11.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8410454800676: \"99044ec6-d72a-4b0d-b572-fb104460bc29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1684390
+        "gn:id":1684390,
+        "ovtr:id":"99044ec6-d72a-4b0d-b572-fb104460bc29"
     },
     "wof:country":"PH",
     "wof:geomhash":"8ef6911f973a85544a7ab7c0ca450dcd",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1209737103,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tagobong",
     "wof:parent_id":1108698827,
     "wof:placetype":"locality",

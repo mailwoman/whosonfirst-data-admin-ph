@@ -28,6 +28,12 @@
     "lbl:bbox":"124.28778,8.49278,124.32778,8.53278",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8402647557520: \"2190305a-0504-4dda-bdce-ef2c7334daba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6569535
+        "gn:id":6569535,
+        "ovtr:id":"2190305a-0504-4dda-bdce-ef2c7334daba"
     },
     "wof:country":"PH",
     "wof:geomhash":"508465a15433218ad6da024ebe712423",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1243448005,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hampason",
     "wof:parent_id":1108697771,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"123.29667,10.38,123.33667,10.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8113516765723: \"c5549343-ed75-4bdd-a283-7e30476ea5c2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1683605
+        "gn:id":1683605,
+        "ovtr:id":"c5549343-ed75-4bdd-a283-7e30476ea5c2"
     },
     "wof:country":"PH",
     "wof:geomhash":"06d1f521509a502db1c6a35a7661483e",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343689889,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tambilagao",
     "wof:parent_id":1108699123,
     "wof:placetype":"locality",

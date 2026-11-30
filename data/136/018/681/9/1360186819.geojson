@@ -28,6 +28,12 @@
     "lbl:bbox":"121.4945,18.2837,121.5345,18.3237",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620883047224: \"a82033e6-a56f-40e6-b5e1-a51b0bb99340\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7414635
+        "gn:id":7414635,
+        "ovtr:id":"a82033e6-a56f-40e6-b5e1-a51b0bb99340"
     },
     "wof:country":"PH",
     "wof:geomhash":"0568a854eec67abd586dbb7ff9b18622",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1360186819,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Calapawan",
     "wof:parent_id":1108696853,
     "wof:placetype":"locality",

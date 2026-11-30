@@ -29,6 +29,12 @@
     "lbl:bbox":"124.87722,12.34861,124.91722,12.38861",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142335844717: \"fcfcabf8-75b3-42a8-9351-b38c0cdf9496\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1715239
+        "gn:id":1715239,
+        "ovtr:id":"fcfcabf8-75b3-42a8-9351-b38c0cdf9496"
     },
     "wof:country":"PH",
     "wof:geomhash":"b9985ad1c56134e258ba8f1dc401adfd",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259773411,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Deet Suba",
     "wof:parent_id":1108699499,
     "wof:placetype":"locality",

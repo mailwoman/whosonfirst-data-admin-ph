@@ -28,6 +28,12 @@
     "lbl:bbox":"124.8594,11.6376,124.8994,11.6776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916120043108: \"53363db3-ed36-4bd2-a3e2-958c9bd3b201\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1705770
+        "gn:id":1705770,
+        "ovtr:id":"53363db3-ed36-4bd2-a3e2-958c9bd3b201"
     },
     "wof:country":"PH",
     "wof:geomhash":"c477257e0d345ab3275685153dc32af6",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1293573977,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lomantang",
     "wof:parent_id":1108698657,
     "wof:placetype":"locality",

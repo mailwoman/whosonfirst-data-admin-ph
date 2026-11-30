@@ -28,6 +28,12 @@
     "lbl:bbox":"123.1644,9.1441,123.2044,9.1841",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681309692693: \"d942a8da-c00f-421f-af26-3be2f8c35b1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1698069
+        "gn:id":1698069,
+        "ovtr:id":"d942a8da-c00f-421f-af26-3be2f8c35b1d"
     },
     "wof:country":"PH",
     "wof:geomhash":"63fa36d61b3f6cfe885393403d7cfa8d",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310232929,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nasigid",
     "wof:parent_id":1108699891,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"124.43444,7.09694,124.47444,7.13694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240190662055: \"5125aa91-4da9-4286-84b3-f06f55f0dfe2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1685309
+        "gn:id":1685309,
+        "ovtr:id":"5125aa91-4da9-4286-84b3-f06f55f0dfe2"
     },
     "wof:country":"PH",
     "wof:geomhash":"e28aff5958b1b39db16821f605163cff",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225818739,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sambulauan",
     "wof:parent_id":1108698475,
     "wof:placetype":"locality",

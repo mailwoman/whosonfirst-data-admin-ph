@@ -28,6 +28,12 @@
     "lbl:bbox":"125.31139,7.37694,125.35139,7.41694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218977636678: \"78f67a8b-8bd8-4a20-8f95-ea5919daf390\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702770
+        "gn:id":1702770,
+        "ovtr:id":"78f67a8b-8bd8-4a20-8f95-ea5919daf390"
     },
     "wof:country":"PH",
     "wof:geomhash":"37d950f6a1a7aced1de629e794ac2574",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1193114545,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malikong-kong",
     "wof:parent_id":1108698611,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"125.51333,11.21333,125.55333,11.25333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8850485400386: \"e44a0dc6-ca25-46c7-a0d5-ee7ddc808eb0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1719706
+        "gn:id":1719706,
+        "ovtr:id":"e44a0dc6-ca25-46c7-a0d5-ee7ddc808eb0"
     },
     "wof:country":"PH",
     "wof:geomhash":"110bee18c511541bec6a5be532373dc8",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1310289749,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Camcuenes",
     "wof:parent_id":1108697627,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"120.6213,17.636,120.6613,17.676",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8575349901874: \"0147d504-474c-4837-827b-6c0cdf074242\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7427998
+        "gn:id":7427998,
+        "ovtr:id":"0147d504-474c-4837-827b-6c0cdf074242"
     },
     "wof:country":"PH",
     "wof:geomhash":"9c35233b2285f9c73edef69ee852306d",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326599623,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidungan",
     "wof:parent_id":1108697439,
     "wof:placetype":"locality",

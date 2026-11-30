@@ -28,6 +28,12 @@
     "lbl:bbox":"123.0149,14.0624,123.0549,14.1024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8623598568903: \"afb1df4d-52ae-4e0d-93ac-2c6aa5b83fb6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1702293
+        "gn:id":1702293,
+        "ovtr:id":"afb1df4d-52ae-4e0d-93ac-2c6aa5b83fb6"
     },
     "wof:country":"PH",
     "wof:geomhash":"abf517c87663812d85c2ff98aa91b948",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1360078085,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manbungalon",
     "wof:parent_id":1108698461,
     "wof:placetype":"locality",

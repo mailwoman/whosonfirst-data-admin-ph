@@ -28,6 +28,12 @@
     "lbl:bbox":"121.3943,13.9874,121.4343,14.0274",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408571074405: \"0182b434-cb21-4e73-8fe8-2bdb211c9f97\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1701880
+        "gn:id":1701880,
+        "ovtr:id":"0182b434-cb21-4e73-8fe8-2bdb211c9f97"
     },
     "wof:country":"PH",
     "wof:geomhash":"ba9b654c401227f8f91a45a6dc1ba693",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293826425,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mangahan",
     "wof:parent_id":1108697245,
     "wof:placetype":"locality",

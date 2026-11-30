@@ -16,6 +16,12 @@
     "lbl:bbox":"123.683,13.0548,123.723,13.0948",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513610183898: \"7ed275ce-480a-403b-ae67-ea55820cb515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -41,6 +47,7 @@
     "wof:concordances":{
         "gn:id":1730632,
         "gp:id":1191776,
+        "ovtr:id":"7ed275ce-480a-403b-ae67-ea55820cb515",
         "qs_pg:id":277430
     },
     "wof:country":"PH",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":890431981,
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aanislag",
     "wof:parent_id":1108697449,
     "wof:placetype":"locality",
