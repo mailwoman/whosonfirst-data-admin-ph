@@ -81,10 +81,9 @@
         "\u039d\u03c4\u03b1\u03b3\u03ba\u03bf\u03c5\u03c0\u03ac\u03bd"
     ],
     "name:eng_x_preferred":[
-        "Ilocos Region"
+        "Dagupan"
     ],
     "name:eng_x_variant":[
-        "Region I",
         "Pangasinan",
         "Dagupan"
     ],
@@ -453,7 +452,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1795733694,
+    "wof:lastmodified":1796117942,
     "wof:name":"Dagupan",
     "wof:parent_id":9895008390,
     "wof:placetype":"region",
